@@ -1,0 +1,13 @@
+{
+  "character_id": "CHR_003",
+  "acceptance_date": "2026-12-23",
+  "repo": "D:\\AI_Studio\\AI @ c0e00ef + local Stage B/C/D upgrades",
+  "blender": "5.0.0",
+  "renderer": "CYCLES / OPTIX NVIDIA RTX A4000 Laptop GPU / 16 samples / OIDN / AgX",
+  "licensing": "All geometry, shape keys and materials locally generated; no third-party scans, paid models or external textures.",
+  "counts": {"chr_meshes": 79, "vertices": 5394, "polygons": 4893, "materials_saved": 13, "bones": 20, "shape_keys": 4, "objects_reopened": 93},
+  "blends": ["project/CHR_003_master.blend", "project/CHR_003_character_master.blend", "project/CHR_003_character_v2.blend", "project/CHR_003_character_v3.blend", "project/CHR_003_turntable.blend", "project/CHR_003_pose_suite.blend"],
+  "renders": {"turntable_full_frames": 120, "standard_views": 5, "pose_tests": 8, "pose_contact_sheet": "renders/pose_tests/pose_contact_sheet.png", "reopen_rerender": "renders/reopen_rerender_check.png"},
+  "reports": ["reports/character_spec.md", "reports/validation_report.json", "reports/quality_validation_report.json", "reports/pose_suite_report.json", "reports/turntable_acceptance_report.md", "reports/turntable_acceptance_report.html", "reports/acceptance_report.md", "reports/known_issues.md"],
+  "verdict": {"automation": "PASS", "film_grade": "FAIL"}
+}

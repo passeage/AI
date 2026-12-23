@@ -1,0 +1,4284 @@
+{
+  "generated_utc": "2026-12-23T07:30:12.499837+00:00",
+  "blend_file": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\remediation\\stage_E\\CHR_003_RUN\\project\\CHR_003_character_v3.blend",
+  "blender_version": "5.0.0",
+  "counts": {
+    "meshes": 79,
+    "armatures": 1,
+    "materials": 13
+  },
+  "summary": {
+    "passed": 10,
+    "failed": 2,
+    "blockers": 0,
+    "major_failures": 1,
+    "manual_review_items": 2
+  },
+  "checks": [
+    {
+      "name": "uv_layers_present",
+      "passed": true,
+      "detail": "Missing: []",
+      "severity": "MAJOR",
+      "category": "UV"
+    },
+    {
+      "name": "uv_bounds_0_1",
+      "passed": true,
+      "detail": "Out-of-range: []",
+      "severity": "MAJOR",
+      "category": "UV"
+    },
+    {
+      "name": "uv_unexpected_overlap",
+      "passed": false,
+      "detail": "Unexpected overlaps: ['CHR_Hair_Clump_00', 'CHR_Hair_Clump_16', 'CHR_Hair_Clump_25', 'CHR_Hair_Clump_26', 'CHR_Hair_Clump_27', 'CHR_Hair_Scalp']",
+      "severity": "MAJOR",
+      "category": "UV"
+    },
+    {
+      "name": "uv_intentional_stack_review",
+      "passed": true,
+      "detail": "Mirrored/stacked/capped need manual review: []",
+      "severity": "MANUAL_REVIEW",
+      "category": "UV"
+    },
+    {
+      "name": "bone_naming",
+      "passed": true,
+      "detail": "Bad names: []",
+      "severity": "MAJOR",
+      "category": "RIG"
+    },
+    {
+      "name": "bone_hierarchy_acyclic",
+      "passed": true,
+      "detail": "Cycles: []",
+      "severity": "BLOCKER",
+      "category": "RIG"
+    },
+    {
+      "name": "unbound_vertices",
+      "passed": true,
+      "detail": "Objects with unbound verts: []",
+      "severity": "MAJOR",
+      "category": "WEIGHT"
+    },
+    {
+      "name": "weight_normalization",
+      "passed": true,
+      "detail": "Objects with sum!=1: []",
+      "severity": "MAJOR",
+      "category": "WEIGHT"
+    },
+    {
+      "name": "abnormal_weights",
+      "passed": true,
+      "detail": "Objects with <0 or >1 weights: []",
+      "severity": "MAJOR",
+      "category": "WEIGHT"
+    },
+    {
+      "name": "empty_deform_groups",
+      "passed": false,
+      "detail": "Objects with empty deform groups: ['CHR_Acc_Buckle', 'CHR_Body_Arm_L', 'CHR_Body_Arm_R', 'CHR_Body_Ear_L', 'CHR_Body_Ear_R', 'CHR_Body_Finger_L_0', 'CHR_Body_Finger_L_1', 'CHR_Body_Finger_L_2', 'CHR_Body_Finger_L_3', 'CHR_Body_Finger_R_0', 'CHR_Body_Finger_R_1', 'CHR_Body_Finger_R_2', 'CHR_Body_Finger_R_3', 'CHR_Body_Foot_L', 'CHR_Body_Foot_R', 'CHR_Body_Leg_L', 'CHR_Body_Leg_R', 'CHR_Body_Palm_L', 'CHR_Body_Palm_R', 'CHR_Body_Thumb_L']",
+      "severity": "NOTE",
+      "category": "WEIGHT"
+    },
+    {
+      "name": "extreme_pose_set_8",
+      "passed": true,
+      "detail": "Poses tested: T_Pose, A_Pose, Arms_Up, Arms_Forward, Elbow_Bend, Deep_Squat, Single_Leg_Lift, Torso_Twist",
+      "severity": "MAJOR",
+      "category": "POSE"
+    },
+    {
+      "name": "pose_visual_deformation_review",
+      "passed": true,
+      "detail": "Shoulder/elbow/wrist/hip/knee deformation & intersections require human visual review",
+      "severity": "MANUAL_REVIEW",
+      "category": "POSE"
+    }
+  ],
+  "uv_details": [
+    {
+      "object": "CHR_Acc_Buckle",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0033,
+            0.9967
+          ],
+          "bounds_v": [
+            0.0033,
+            0.7096
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Arm_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0038,
+            0.874
+          ],
+          "bounds_v": [
+            0.0038,
+            0.9962
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 156,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Arm_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0038,
+            0.874
+          ],
+          "bounds_v": [
+            0.0038,
+            0.9962
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 156,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Ear_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.003,
+            0.997
+          ],
+          "bounds_v": [
+            0.003,
+            0.7506
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 56,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Ear_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.003,
+            0.997
+          ],
+          "bounds_v": [
+            0.003,
+            0.7506
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 56,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Finger_L_0",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.9434
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Finger_L_1",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.9434
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Finger_L_2",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.9434
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Finger_L_3",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.9434
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Finger_R_0",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.9434
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Finger_R_1",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.9434
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Finger_R_2",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.9434
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Finger_R_3",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.9434
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Foot_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0038,
+            0.9962
+          ],
+          "bounds_v": [
+            0.0038,
+            0.98
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 108,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Foot_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0038,
+            0.9962
+          ],
+          "bounds_v": [
+            0.0038,
+            0.98
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 108,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Leg_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0033,
+            0.8365
+          ],
+          "bounds_v": [
+            0.0033,
+            0.9967
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 176,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Leg_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0033,
+            0.8365
+          ],
+          "bounds_v": [
+            0.0033,
+            0.9967
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 176,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Palm_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0037,
+            0.9963
+          ],
+          "bounds_v": [
+            0.0037,
+            0.889
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Palm_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0037,
+            0.9963
+          ],
+          "bounds_v": [
+            0.0037,
+            0.889
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Thumb_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0038,
+            0.9962
+          ],
+          "bounds_v": [
+            0.0038,
+            0.8159
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_Thumb_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0038,
+            0.9962
+          ],
+          "bounds_v": [
+            0.0038,
+            0.8159
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 44,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Body_TorsoHead",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0052,
+            0.9078
+          ],
+          "bounds_v": [
+            0.0052,
+            0.9948
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 1980,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_Belt",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0031,
+            0.7991
+          ],
+          "bounds_v": [
+            0.0031,
+            0.9969
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 112,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_BootFoot_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0037,
+            0.9963
+          ],
+          "bounds_v": [
+            0.0037,
+            0.8559
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 108,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_BootFoot_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0037,
+            0.9963
+          ],
+          "bounds_v": [
+            0.0037,
+            0.8559
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 108,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_BootShaft_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0029,
+            0.9971
+          ],
+          "bounds_v": [
+            0.0029,
+            0.5437
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 64,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_BootShaft_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0029,
+            0.9971
+          ],
+          "bounds_v": [
+            0.0029,
+            0.5437
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 64,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_Collar",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0034,
+            0.9966
+          ],
+          "bounds_v": [
+            0.0034,
+            0.9648
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 144,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_Sleeve_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0037,
+            0.8942
+          ],
+          "bounds_v": [
+            0.0037,
+            0.9963
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 128,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_Sleeve_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0037,
+            0.8942
+          ],
+          "bounds_v": [
+            0.0037,
+            0.9963
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 128,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_Trouser_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0036,
+            0.8398
+          ],
+          "bounds_v": [
+            0.0036,
+            0.9964
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 128,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_Trouser_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0036,
+            0.8398
+          ],
+          "bounds_v": [
+            0.0036,
+            0.9964
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 128,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_Tunic",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0029,
+            0.9471
+          ],
+          "bounds_v": [
+            0.0029,
+            0.9971
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 672,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Cloth_Vest",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0032,
+            0.9414
+          ],
+          "bounds_v": [
+            0.0032,
+            0.9968
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 448,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_Brow_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0037,
+            0.9309
+          ],
+          "bounds_v": [
+            0.0037,
+            0.9963
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 56,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_Brow_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0037,
+            0.9309
+          ],
+          "bounds_v": [
+            0.0037,
+            0.9963
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 56,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_EyeSclera_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.7546
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 288,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_EyeSclera_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.7639
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 288,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_Iris_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.7282
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 196,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_Iris_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.004,
+            0.996
+          ],
+          "bounds_v": [
+            0.004,
+            0.7282
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 196,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_LowerLid_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0043,
+            0.936
+          ],
+          "bounds_v": [
+            0.0043,
+            0.9957
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 56,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_LowerLid_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0043,
+            0.936
+          ],
+          "bounds_v": [
+            0.0043,
+            0.9957
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 56,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_MouthCrease",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0015,
+            0.2591
+          ],
+          "bounds_v": [
+            0.0015,
+            0.9985
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 104,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_Nostril_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0039,
+            0.9961
+          ],
+          "bounds_v": [
+            0.0039,
+            0.753
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 100,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_Nostril_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0041,
+            0.9959
+          ],
+          "bounds_v": [
+            0.0041,
+            0.7575
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 100,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_Pupil_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0039,
+            0.9961
+          ],
+          "bounds_v": [
+            0.0039,
+            0.6679
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 120,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_Pupil_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0039,
+            0.9961
+          ],
+          "bounds_v": [
+            0.0039,
+            0.7241
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 120,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperLid_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0051,
+            0.9829
+          ],
+          "bounds_v": [
+            0.0051,
+            0.9949
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 152,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperLid_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0051,
+            0.9829
+          ],
+          "bounds_v": [
+            0.0051,
+            0.995
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 152,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperTooth_00",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0041,
+            0.9959
+          ],
+          "bounds_v": [
+            0.0041,
+            0.8061
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperTooth_01",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0042,
+            0.9958
+          ],
+          "bounds_v": [
+            0.0042,
+            0.8336
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperTooth_02",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0042,
+            0.9958
+          ],
+          "bounds_v": [
+            0.0042,
+            0.8336
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperTooth_03",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0042,
+            0.9958
+          ],
+          "bounds_v": [
+            0.0042,
+            0.8336
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperTooth_04",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0042,
+            0.9958
+          ],
+          "bounds_v": [
+            0.0042,
+            0.8336
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperTooth_05",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0042,
+            0.9958
+          ],
+          "bounds_v": [
+            0.0042,
+            0.8336
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperTooth_06",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0042,
+            0.9958
+          ],
+          "bounds_v": [
+            0.0042,
+            0.8336
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Face_UpperTooth_07",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0042,
+            0.9958
+          ],
+          "bounds_v": [
+            0.0042,
+            0.8336
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 80,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_00",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.008,
+            0.7449
+          ],
+          "bounds_v": [
+            0.008,
+            0.992
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 1,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "FAIL"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_01",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0077,
+            0.7136
+          ],
+          "bounds_v": [
+            0.0077,
+            0.9923
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_02",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0081,
+            0.7826
+          ],
+          "bounds_v": [
+            0.0081,
+            0.9919
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_03",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0093,
+            0.8605
+          ],
+          "bounds_v": [
+            0.0093,
+            0.9907
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_04",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0089,
+            0.8031
+          ],
+          "bounds_v": [
+            0.0089,
+            0.9911
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_05",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0089,
+            0.8099
+          ],
+          "bounds_v": [
+            0.0089,
+            0.9911
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_06",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0092,
+            0.8877
+          ],
+          "bounds_v": [
+            0.0092,
+            0.9908
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_07",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0092,
+            0.8872
+          ],
+          "bounds_v": [
+            0.0092,
+            0.9908
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_08",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0092,
+            0.8877
+          ],
+          "bounds_v": [
+            0.0092,
+            0.9908
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_09",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0089,
+            0.8099
+          ],
+          "bounds_v": [
+            0.0089,
+            0.9911
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_10",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0089,
+            0.8031
+          ],
+          "bounds_v": [
+            0.0089,
+            0.9911
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_11",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0093,
+            0.8605
+          ],
+          "bounds_v": [
+            0.0093,
+            0.9907
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_12",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0081,
+            0.7826
+          ],
+          "bounds_v": [
+            0.0081,
+            0.9919
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_13",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0077,
+            0.7136
+          ],
+          "bounds_v": [
+            0.0077,
+            0.9923
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_14",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.008,
+            0.7449
+          ],
+          "bounds_v": [
+            0.008,
+            0.992
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_15",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0083,
+            0.7823
+          ],
+          "bounds_v": [
+            0.0083,
+            0.9917
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_16",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0078,
+            0.5989
+          ],
+          "bounds_v": [
+            0.0078,
+            0.9922
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 2,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "FAIL"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_17",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0078,
+            0.5982
+          ],
+          "bounds_v": [
+            0.0078,
+            0.9922
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_25",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0078,
+            0.5982
+          ],
+          "bounds_v": [
+            0.0078,
+            0.9922
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 4,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "FAIL"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_26",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0078,
+            0.5989
+          ],
+          "bounds_v": [
+            0.0078,
+            0.9922
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 6,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "FAIL"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Clump_27",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0083,
+            0.7823
+          ],
+          "bounds_v": [
+            0.0083,
+            0.9917
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 60,
+          "overlap_pairs": 3,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "FAIL"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_Hair_Scalp",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0111,
+            0.9889
+          ],
+          "bounds_v": [
+            0.0111,
+            0.9174
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 286,
+          "overlap_pairs": 16,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": false,
+          "verdict": "FAIL"
+        }
+      ],
+      "capped": false
+    }
+  ],
+  "weight_details": [
+    {
+      "object": "CHR_Acc_Buckle",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "forearm.L",
+        "root",
+        "neck",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Arm_L",
+      "vertices": 80,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "pelvis",
+        "foot.R",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "root",
+        "neck",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Arm_R",
+      "vertices": 80,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "forearm.L",
+        "root",
+        "neck"
+      ]
+    },
+    {
+      "object": "CHR_Body_Ear_L",
+      "vertices": 30,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Ear_R",
+      "vertices": 30,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Finger_L_0",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Finger_L_1",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Finger_L_2",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Finger_L_3",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Finger_R_0",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Finger_R_1",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Finger_R_2",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Finger_R_3",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Foot_L",
+      "vertices": 56,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "hand.R",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Foot_R",
+      "vertices": 56,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Leg_L",
+      "vertices": 90,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "foot.R",
+        "forearm.R",
+        "shin.R",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Leg_R",
+      "vertices": 90,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "hand.L",
+        "shin.L",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Palm_L",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "pelvis",
+        "foot.R",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Palm_R",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest"
+      ]
+    },
+    {
+      "object": "CHR_Body_Thumb_L",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_Thumb_R",
+      "vertices": 24,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Body_TorsoHead",
+      "vertices": 992,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "root"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_Belt",
+      "vertices": 84,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "root",
+        "neck"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_BootFoot_L",
+      "vertices": 56,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "hand.R",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_BootFoot_R",
+      "vertices": 56,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_BootShaft_L",
+      "vertices": 48,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_BootShaft_R",
+      "vertices": 48,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "hand.L",
+        "shin.L",
+        "forearm.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_Collar",
+      "vertices": 96,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_Sleeve_L",
+      "vertices": 80,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "head",
+        "pelvis",
+        "foot.R",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_Sleeve_R",
+      "vertices": 80,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "head",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "forearm.L",
+        "root"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_Trouser_L",
+      "vertices": 80,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "hand.R",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "foot.R",
+        "forearm.R",
+        "shin.R",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_Trouser_R",
+      "vertices": 80,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "hand.L",
+        "shin.L",
+        "forearm.L",
+        "root",
+        "neck",
+        "chest",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_Tunic",
+      "vertices": 364,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "head",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "root"
+      ]
+    },
+    {
+      "object": "CHR_Cloth_Vest",
+      "vertices": 252,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "head",
+        "foot.R",
+        "hand.L",
+        "shin.L",
+        "shin.R",
+        "root"
+      ]
+    },
+    {
+      "object": "CHR_Face_Brow_L",
+      "vertices": 30,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_Brow_R",
+      "vertices": 30,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_EyeSclera_L",
+      "vertices": 146,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_EyeSclera_R",
+      "vertices": 146,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_Iris_L",
+      "vertices": 100,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_Iris_R",
+      "vertices": 100,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_LowerLid_L",
+      "vertices": 30,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_LowerLid_R",
+      "vertices": 30,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_MouthCrease",
+      "vertices": 54,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_Nostril_L",
+      "vertices": 52,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_Nostril_R",
+      "vertices": 52,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_Pupil_L",
+      "vertices": 62,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_Pupil_R",
+      "vertices": 62,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperLid_L",
+      "vertices": 78,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperLid_R",
+      "vertices": 78,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperTooth_00",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperTooth_01",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperTooth_02",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperTooth_03",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperTooth_04",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperTooth_05",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperTooth_06",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Face_UpperTooth_07",
+      "vertices": 42,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_00",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_01",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_02",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_03",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_04",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_05",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_06",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_07",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_08",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_09",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_10",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_11",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_12",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_13",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_14",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_15",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_16",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_17",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "clavicle.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_25",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_26",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Clump_27",
+      "vertices": 32,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "clavicle.R",
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    },
+    {
+      "object": "CHR_Hair_Scalp",
+      "vertices": 160,
+      "unbound_vertices": [],
+      "non_normalized_samples": [],
+      "abnormal_weight_samples": [],
+      "empty_deform_groups": [
+        "foot.L",
+        "hand.R",
+        "thigh.L",
+        "upper_arm.L",
+        "pelvis",
+        "foot.R",
+        "hand.L",
+        "thigh.R",
+        "shin.L",
+        "forearm.R",
+        "shin.R",
+        "spine",
+        "forearm.L",
+        "root",
+        "upper_arm.R"
+      ]
+    }
+  ],
+  "rig_details": {
+    "bone_count": 20,
+    "deform_bones": 20,
+    "bad_names": [],
+    "root_bones": [
+      "root"
+    ],
+    "cycles": [],
+    "non_deform_bones": []
+  },
+  "pose_details": {
+    "T_Pose": {
+      "joint_heads_world": {
+        "head": [
+          0.0,
+          0.0,
+          1.6
+        ],
+        "hand.L": [
+          0.632,
+          -0.115,
+          1.074
+        ],
+        "hand.R": [
+          -0.632,
+          -0.115,
+          1.074
+        ],
+        "foot.L": [
+          0.115,
+          0.01,
+          0.09
+        ],
+        "foot.R": [
+          -0.115,
+          0.01,
+          0.09
+        ]
+      },
+      "body_clothing_bvh_overlap_pairs": {
+        "CHR_Body_TorsoHead vs CHR_Cloth_Vest": 0,
+        "CHR_Body_TorsoHead vs CHR_Cloth_Tunic": 0,
+        "CHR_Body_Arm_L vs CHR_Cloth_Sleeve_L": 0,
+        "CHR_Body_Arm_R vs CHR_Cloth_Sleeve_R": 0,
+        "CHR_Body_Leg_L vs CHR_Cloth_Trouser_L": 0,
+        "CHR_Body_Leg_R vs CHR_Cloth_Trouser_R": 0
+      },
+      "visual_review": "MANUAL_REVIEW"
+    },
+    "A_Pose": {
+      "joint_heads_world": {
+        "head": [
+          0.0,
+          0.0,
+          1.6
+        ],
+        "hand.L": [
+          0.38,
+          -0.025,
+          0.9
+        ],
+        "hand.R": [
+          -0.38,
+          -0.025,
+          0.9
+        ],
+        "foot.L": [
+          0.115,
+          0.01,
+          0.09
+        ],
+        "foot.R": [
+          -0.115,
+          0.01,
+          0.09
+        ]
+      },
+      "body_clothing_bvh_overlap_pairs": {
+        "CHR_Body_TorsoHead vs CHR_Cloth_Vest": 0,
+        "CHR_Body_TorsoHead vs CHR_Cloth_Tunic": 0,
+        "CHR_Body_Arm_L vs CHR_Cloth_Sleeve_L": 0,
+        "CHR_Body_Arm_R vs CHR_Cloth_Sleeve_R": 0,
+        "CHR_Body_Leg_L vs CHR_Cloth_Trouser_L": 0,
+        "CHR_Body_Leg_R vs CHR_Cloth_Trouser_R": 0
+      },
+      "visual_review": "MANUAL_REVIEW"
+    },
+    "Arms_Up": {
+      "joint_heads_world": {
+        "head": [
+          0.0,
+          0.0,
+          1.6
+        ],
+        "hand.L": [
+          0.175,
+          -0.549,
+          1.284
+        ],
+        "hand.R": [
+          -0.175,
+          -0.549,
+          1.284
+        ],
+        "foot.L": [
+          0.115,
+          0.01,
+          0.09
+        ],
+        "foot.R": [
+          -0.115,
+          0.01,
+          0.09
+        ]
+      },
+      "body_clothing_bvh_overlap_pairs": {
+        "CHR_Body_TorsoHead vs CHR_Cloth_Vest": 0,
+        "CHR_Body_TorsoHead vs CHR_Cloth_Tunic": 40,
+        "CHR_Body_Arm_L vs CHR_Cloth_Sleeve_L": 0,
+        "CHR_Body_Arm_R vs CHR_Cloth_Sleeve_R": 0,
+        "CHR_Body_Leg_L vs CHR_Cloth_Trouser_L": 0,
+        "CHR_Body_Leg_R vs CHR_Cloth_Trouser_R": 0
+      },
+      "visual_review": "MANUAL_REVIEW"
+    },
+    "Arms_Forward": {
+      "joint_heads_world": {
+        "head": [
+          0.0,
+          0.0,
+          1.6
+        ],
+        "hand.L": [
+          0.074,
+          -0.547,
+          1.305
+        ],
+        "hand.R": [
+          -0.074,
+          -0.547,
+          1.305
+        ],
+        "foot.L": [
+          0.115,
+          0.01,
+          0.09
+        ],
+        "foot.R": [
+          -0.115,
+          0.01,
+          0.09
+        ]
+      },
+      "body_clothing_bvh_overlap_pairs": {
+        "CHR_Body_TorsoHead vs CHR_Cloth_Vest": 728,
+        "CHR_Body_TorsoHead vs CHR_Cloth_Tunic": 1254,
+        "CHR_Body_Arm_L vs CHR_Cloth_Sleeve_L": 0,
+        "CHR_Body_Arm_R vs CHR_Cloth_Sleeve_R": 0,
+        "CHR_Body_Leg_L vs CHR_Cloth_Trouser_L": 16,
+        "CHR_Body_Leg_R vs CHR_Cloth_Trouser_R": 16
+      },
+      "visual_review": "MANUAL_REVIEW"
+    },
+    "Elbow_Bend": {
+      "joint_heads_world": {
+        "head": [
+          0.0,
+          0.0,
+          1.6
+        ],
+        "hand.L": [
+          0.244,
+          -0.265,
+          1.081
+        ],
+        "hand.R": [
+          -0.244,
+          -0.265,
+          1.081
+        ],
+        "foot.L": [
+          0.115,
+          0.01,
+          0.09
+        ],
+        "foot.R": [
+          -0.115,
+          0.01,
+          0.09
+        ]
+      },
+      "body_clothing_bvh_overlap_pairs": {
+        "CHR_Body_TorsoHead vs CHR_Cloth_Vest": 0,
+        "CHR_Body_TorsoHead vs CHR_Cloth_Tunic": 32,
+        "CHR_Body_Arm_L vs CHR_Cloth_Sleeve_L": 0,
+        "CHR_Body_Arm_R vs CHR_Cloth_Sleeve_R": 0,
+        "CHR_Body_Leg_L vs CHR_Cloth_Trouser_L": 0,
+        "CHR_Body_Leg_R vs CHR_Cloth_Trouser_R": 0
+      },
+      "visual_review": "MANUAL_REVIEW"
+    },
+    "Deep_Squat": {
+      "joint_heads_world": {
+        "head": [
+          0.0,
+          0.32,
+          1.6
+        ],
+        "hand.L": [
+          0.38,
+          0.295,
+          0.9
+        ],
+        "hand.R": [
+          -0.38,
+          0.295,
+          0.9
+        ],
+        "foot.L": [
+          0.106,
+          0.249,
+          0.416
+        ],
+        "foot.R": [
+          -0.106,
+          0.249,
+          0.416
+        ]
+      },
+      "body_clothing_bvh_overlap_pairs": {
+        "CHR_Body_TorsoHead vs CHR_Cloth_Vest": 0,
+        "CHR_Body_TorsoHead vs CHR_Cloth_Tunic": 0,
+        "CHR_Body_Arm_L vs CHR_Cloth_Sleeve_L": 0,
+        "CHR_Body_Arm_R vs CHR_Cloth_Sleeve_R": 0,
+        "CHR_Body_Leg_L vs CHR_Cloth_Trouser_L": 0,
+        "CHR_Body_Leg_R vs CHR_Cloth_Trouser_R": 0
+      },
+      "visual_review": "MANUAL_REVIEW"
+    },
+    "Single_Leg_Lift": {
+      "joint_heads_world": {
+        "head": [
+          0.0,
+          0.0,
+          1.6
+        ],
+        "hand.L": [
+          0.38,
+          -0.025,
+          0.9
+        ],
+        "hand.R": [
+          -0.38,
+          -0.025,
+          0.9
+        ],
+        "foot.L": [
+          0.105,
+          -0.217,
+          0.266
+        ],
+        "foot.R": [
+          -0.115,
+          0.01,
+          0.09
+        ]
+      },
+      "body_clothing_bvh_overlap_pairs": {
+        "CHR_Body_TorsoHead vs CHR_Cloth_Vest": 0,
+        "CHR_Body_TorsoHead vs CHR_Cloth_Tunic": 0,
+        "CHR_Body_Arm_L vs CHR_Cloth_Sleeve_L": 0,
+        "CHR_Body_Arm_R vs CHR_Cloth_Sleeve_R": 0,
+        "CHR_Body_Leg_L vs CHR_Cloth_Trouser_L": 0,
+        "CHR_Body_Leg_R vs CHR_Cloth_Trouser_R": 0
+      },
+      "visual_review": "MANUAL_REVIEW"
+    },
+    "Torso_Twist": {
+      "joint_heads_world": {
+        "head": [
+          -0.346,
+          0.0,
+          1.48
+        ],
+        "hand.L": [
+          0.415,
+          -0.025,
+          1.242
+        ],
+        "hand.R": [
+          -0.131,
+          -0.025,
+          0.712
+        ],
+        "foot.L": [
+          0.115,
+          0.01,
+          0.09
+        ],
+        "foot.R": [
+          -0.115,
+          0.01,
+          0.09
+        ]
+      },
+      "body_clothing_bvh_overlap_pairs": {
+        "CHR_Body_TorsoHead vs CHR_Cloth_Vest": 86,
+        "CHR_Body_TorsoHead vs CHR_Cloth_Tunic": 196,
+        "CHR_Body_Arm_L vs CHR_Cloth_Sleeve_L": 0,
+        "CHR_Body_Arm_R vs CHR_Cloth_Sleeve_R": 0,
+        "CHR_Body_Leg_L vs CHR_Cloth_Trouser_L": 0,
+        "CHR_Body_Leg_R vs CHR_Cloth_Trouser_R": 53
+      },
+      "visual_review": "MANUAL_REVIEW"
+    }
+  },
+  "artistic_approval": "NOT_GRANTED_BY_MACHINE_CHECK"
+}
