@@ -43,6 +43,8 @@ def main():
 
     mesh_count = 0
     nonmanifold = 0
+    boundary_edges = 0
+    wire_edges = 0
     loose_vertices = 0
     degenerate_faces = 0
     uv_missing = []
@@ -61,7 +63,9 @@ def main():
                 import bmesh
                 bm = bmesh.new()
                 bm.from_mesh(mesh)
-                nonmanifold += sum(1 for e in bm.edges if not e.is_manifold)
+                nonmanifold += sum(1 for e in bm.edges if len(e.link_faces) > 2)
+                boundary_edges += sum(1 for e in bm.edges if len(e.link_faces) == 1)
+                wire_edges += sum(1 for e in bm.edges if len(e.link_faces) == 0)
                 loose_vertices += sum(1 for v in bm.verts if not v.link_edges)
                 degenerate_faces += sum(1 for f in bm.faces if f.calc_area() <= 1e-12)
             finally:
@@ -71,7 +75,9 @@ def main():
         if opt.require_rig and not has_armature_mod:
             deformation_missing.append(obj.name)
 
-    results.append(check("nonmanifold_edges", nonmanifold == 0, f"{nonmanifold} non-manifold edge(s)", "MAJOR"))
+    results.append(check("nonmanifold_edges", nonmanifold == 0, f"{nonmanifold} edges shared by more than two faces", "MAJOR"))
+    results.append(check("boundary_edges", True, f"{boundary_edges} boundary edge(s); review clothing shells/cards as appropriate", "NOTE"))
+    results.append(check("wire_edges", wire_edges == 0, f"{wire_edges} edge(s) with no linked faces", "MAJOR"))
     results.append(check("loose_vertices", loose_vertices == 0, f"{loose_vertices} loose vertex/vertices", "MAJOR"))
     results.append(check("degenerate_faces", degenerate_faces == 0, f"{degenerate_faces} zero-area face(s)", "MAJOR"))
     results.append(check("uv_layers", not uv_missing, f"Missing on: {uv_missing[:30]}", "MAJOR"))
