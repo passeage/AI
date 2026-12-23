@@ -33,7 +33,13 @@ def main():
     output = bpy.path.abspath(opt.output)
     os.makedirs(output, exist_ok=True)
     results = []
-    meshes = [o for o in bpy.data.objects if o.type == "MESH" and (o.name.startswith(opt.character_prefix) or any(c.name.startswith(opt.character_prefix) for c in o.users_collection))]
+    character_collection_suffixes = ("_BODY", "_FACE", "_CLOTHING", "_HAIR", "_ACCESSORIES", "_PROPS")
+    meshes = [o for o in bpy.data.objects if o.type == "MESH" and (
+        o.name.startswith(opt.character_prefix) or any(
+            c.name.startswith(opt.character_prefix) and c.name[len(opt.character_prefix):].split("_")[0] in {s[1:] for s in character_collection_suffixes}
+            for c in o.users_collection
+        )
+    )]
     armatures = [o for o in bpy.data.objects if o.type == "ARMATURE"]
     results.append(check("character_mesh_exists", len(meshes) > 0, f"{len(meshes)} character mesh object(s)", "BLOCKER"))
     results.append(check("scene_camera_exists", bpy.context.scene.camera is not None, "Scene camera assigned" if bpy.context.scene.camera else "No active camera", "MAJOR"))
