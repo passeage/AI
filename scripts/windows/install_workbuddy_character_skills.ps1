@@ -1,10 +1,21 @@
 [CmdletBinding(SupportsShouldProcess=$true)]
 param(
-    [string]$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path,
+    [string]$RepoRoot = "",
     [string]$InstallRoot = (Join-Path $env:USERPROFILE ".workbuddy\skills"),
     [switch]$Force
 )
 $ErrorActionPreference = "Stop"
+if ([string]::IsNullOrWhiteSpace($RepoRoot)) {
+    $scriptDir = $PSScriptRoot
+    if ([string]::IsNullOrWhiteSpace($scriptDir)) {
+        $scriptPath = $MyInvocation.MyCommand.Path
+        if ([string]::IsNullOrWhiteSpace($scriptPath)) {
+            throw "Cannot determine installer location. Pass -RepoRoot explicitly."
+        }
+        $scriptDir = Split-Path -Parent $scriptPath
+    }
+    $RepoRoot = (Resolve-Path (Join-Path $scriptDir "..\..")).Path
+}
 $SkillNames = @(
     "character-production",
     "character-modeling",
