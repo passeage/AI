@@ -9,11 +9,14 @@ It intentionally does NOT claim to generate a finished human character.
 import argparse
 import json
 import os
+import shutil
 import sys
 from datetime import datetime, timezone
 
 import bpy
 from mathutils import Vector
+
+PROJECT_DIR_CREATED = False
 
 
 def args_after_separator():
@@ -67,11 +70,13 @@ def create_text(name, body, location, size, material, coll):
     return obj
 
 
-def main():
+def _main_impl():
+    global PROJECT_DIR_CREATED
     opt = parse_args()
     project = os.path.abspath(opt.output)
     os.makedirs(project, exist_ok=False)
-    for folder in ("source/scripts", "source/references", "textures/source",
+    PROJECT_DIR_CREATED = True
+    for folder in ("project", "source/scripts", "source/references", "textures/source",
                    "textures/baked", "renders/clay", "renders/lookdev",
                    "renders/turntable", "renders/pose_tests", "reports"):
         os.makedirs(os.path.join(project, folder), exist_ok=True)
@@ -177,6 +182,18 @@ def main():
 
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(project, "project", f"{opt.name}_master.blend"))
     print(f"CHARACTER_PROJECT_CREATED={project}")
+
+
+def main():
+    opt = parse_args()
+    project = os.path.abspath(opt.output)
+    try:
+        _main_impl()
+    except Exception:
+        # Roll back only a directory created by this invocation; never touch pre-existing data.
+        if PROJECT_DIR_CREATED and os.path.isdir(project):
+            shutil.rmtree(project, ignore_errors=True)
+        raise
 
 
 if __name__ == "__main__":
