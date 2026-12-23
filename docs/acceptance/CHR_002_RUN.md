@@ -52,7 +52,7 @@
 
 ## 质量门
 
-- Stage 2：FAIL（轮廓/比例 blockout 不等于完成级人物）
+- Stage 2：本次摘要未单独给出门禁签字；Blockout 不得视为成品。
 - Stage 3：FAIL（面部解剖和表情系统不足）
 - Stage 4：FAIL（生产拓扑、UV 与烘焙未完成）
 - Stage 5：FAIL（服装与头发未达到物理制作/碰撞验收）
