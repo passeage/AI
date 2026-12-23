@@ -6,6 +6,10 @@
 
 ## 快速入口
 - [Windows 安装指南](INSTALL.md)
+- [MCP 与软件集成总览](integrations/README.md)
+- [历史 MCP 状态台账](integrations/STATUS_REGISTER.md)
+- [Skills 技能目录](skills/README.md)
+- [工作流目录](workflows/README.md)
 - [工作站架构](docs/ARCHITECTURE.md)
 - [制作与交付标准](docs/DELIVERY_STANDARD.md)
 - [资产许可规范](docs/ASSET_LICENSING.md)
@@ -16,13 +20,13 @@
 2. 可重复执行：脚本使用明确命名，不随意删除或覆盖用户数据。
 3. 先验证再集成：第三方 MCP / 插件需核对维护状态、Blender 版本兼容性和许可证。
 4. 安全默认：不提交密钥、不自动上传素材、不静默安装未知可执行文件。
-5. 分级渲染：先低采样预览，再逐镜头提升质量。
+5. 状态准确：已安装、已配置、已验证、已调研候选分开登记。
 
 ## 目录
 - blender：脚本与渲染预设
 - skills：场景、人物、绑定、动画、摄影机、灯光、写实渲染技能
 - workflows：历史重建、电影动画、人物制作、后期流程
-- integrations：Codex / WorkBuddy MCP 配置模板
+- integrations：Codex / WorkBuddy / Adobe / ChatCut / Remotion / Blender 的集成与状态
 - scripts/windows：环境检查脚本
 - docs：架构、许可和交付规范
 
