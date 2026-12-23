@@ -1,12 +1,13 @@
 # 工作流目录索引
 
-本仓库工作流按制作阶段分类，目标是让 AI Agent 能按步骤执行并交付可编辑工程。
+本仓库工作流按制作阶段分类，目标是让 WorkBuddy 按步骤执行并交付可编辑工程。
 
 | 类别 | 工作流 | 适用任务 |
 |---|---|---|
 | 历史重建 | [historical-reconstruction](historical-reconstruction/WORKFLOW.md) | 历史人物、建筑、服饰、器物和场景复原 |
 | 电影动画 | [cinematic-animation](cinematic-animation/WORKFLOW.md) | 镜头脚本、调度、Blocking、动画精修和渲染 |
 | 人物资产 | [character-production](character-production/WORKFLOW.md) | 三视图、建模、材质、绑定、表情和动作测试 |
+| **电影级写实人物** | [photorealistic-character](photorealistic-character/WORKFLOW.md) | 通用人物设计、写实建模、拓扑、服装、毛发、绑定与验收 |
 | 视频后期 | [video-post-production](video-post-production/WORKFLOW.md) | Blender → AE / Photoshop / Remotion |
 
 ## 关联软件
