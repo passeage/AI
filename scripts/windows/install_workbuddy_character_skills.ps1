@@ -1,0 +1,42 @@
+[CmdletBinding(SupportsShouldProcess=$true)]
+param(
+    [string]$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path,
+    [string]$InstallRoot = (Join-Path $env:USERPROFILE ".workbuddy\skills"),
+    [switch]$Force
+)
+$ErrorActionPreference = "Stop"
+$SkillNames = @(
+    "character-production",
+    "human-anatomy",
+    "face-sculpting",
+    "topology-retopology",
+    "clothing-hair",
+    "character-lookdev",
+    "character-quality-audit"
+)
+if (-not (Test-Path -LiteralPath $InstallRoot)) {
+    New-Item -ItemType Directory -Path $InstallRoot -Force | Out-Null
+}
+$stamp = Get-Date -Format "yyyyMMdd-HHmmss"
+foreach ($name in $SkillNames) {
+    $source = Join-Path $RepoRoot ("skills\" + $name)
+    $target = Join-Path $InstallRoot $name
+    if (-not (Test-Path -LiteralPath (Join-Path $source "SKILL.md"))) {
+        throw "Missing source Skill: $source\SKILL.md"
+    }
+    if (Test-Path -LiteralPath $target) {
+        if (-not $Force) {
+            Write-Warning "Skipping existing skill (use -Force to replace): $target"
+            continue
+        }
+        $backup = "$target.backup-$stamp"
+        if ($PSCmdlet.ShouldProcess($target, "Backup existing skill to $backup")) {
+            Move-Item -LiteralPath $target -Destination $backup
+        }
+    }
+    if ($PSCmdlet.ShouldProcess($target, "Install WorkBuddy skill $name")) {
+        Copy-Item -LiteralPath $source -Destination $target -Recurse
+        Write-Host "Installed: $target"
+    }
+}
+Write-Host "Done. Restart or refresh WorkBuddy Skills if the new entries are not immediately visible."
