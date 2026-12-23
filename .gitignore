@@ -27,3 +27,21 @@ Thumbs.db
 third_party/*
 !third_party/README.md
 *.zip
+# Character version working copies: keep final .blends + v4 evidence + reports; exclude intermediate renders
+characters/CHR_SAMPLE_BASE/v1_initial/*
+!characters/CHR_SAMPLE_BASE/v1_initial/CHR_SAMPLE_BASE.blend
+!characters/CHR_SAMPLE_BASE/v1_initial/evidence_manifest.json
+characters/CHR_SAMPLE_BASE/v2_sculpt/*
+!characters/CHR_SAMPLE_BASE/v2_sculpt/CHR_SCULPT_v4.blend
+!characters/CHR_SAMPLE_BASE/v2_sculpt/reports/
+characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v2/
+characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v3/
+!characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/
+characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/*
+!characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/full_body/
+!characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/face/
+!characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/details/
+!characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/sculpt_regions/
+!characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/comparison/
+!characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/sculpt_changelog.json
+!characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/mesh_structure_report.json

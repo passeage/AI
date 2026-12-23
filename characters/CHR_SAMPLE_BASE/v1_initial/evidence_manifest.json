@@ -1,0 +1,172 @@
+{
+  "blend": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\CHR_SAMPLE_BASE.blend",
+  "blender": "5.0.0",
+  "base_source": "MPFB2 v2.0.18 (CC0 core assets)",
+  "skin_source": "D:\\AI_Studio\\AI\\third_party\\asset_packs\\skins\\toigo_light_skin_male_freckles\\toigo_light_skin_male_freckles.mhmat",
+  "eye_objects": [
+    "CHR_SAMPLE_Eye_R",
+    "CHR_SAMPLE_Eye_L"
+  ],
+  "device": "GPU",
+  "samples": 24,
+  "mesh": {
+    "verts": 19158,
+    "faces": 18486,
+    "quad_ratio": 1.0,
+    "uv_layers": [
+      "UVMap"
+    ],
+    "materials": [
+      "CHR_SAMPLE_BaseMesh.body",
+      "CHR_SAMPLE_BaseMesh.nipple",
+      "CHR_SAMPLE_BaseMesh.lips",
+      "CHR_SAMPLE_BaseMesh.fingernails",
+      "CHR_SAMPLE_BaseMesh.toenails",
+      "CHR_SAMPLE_BaseMesh.ears",
+      "CHR_SAMPLE_BaseMesh.genitals"
+    ],
+    "height_m": 1.695
+  },
+  "evidence": {
+    "full_front": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\full_body\\full_front.png",
+      "bytes": 257710,
+      "resolution": [
+        480,
+        720
+      ],
+      "camera": "CAM_Full_Front"
+    },
+    "full_side": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\full_body\\full_side.png",
+      "bytes": 246948,
+      "resolution": [
+        480,
+        720
+      ],
+      "camera": "CAM_Full_Side"
+    },
+    "full_back": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\full_body\\full_back.png",
+      "bytes": 255624,
+      "resolution": [
+        480,
+        720
+      ],
+      "camera": "CAM_Full_Back"
+    },
+    "face_front": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\face\\face_front.png",
+      "bytes": 241943,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "CAM_Face_Front"
+    },
+    "face_side": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\face\\face_side.png",
+      "bytes": 237540,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "CAM_Face_Side"
+    },
+    "face_45": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\face\\face_45.png",
+      "bytes": 242147,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "CAM_Face_45"
+    },
+    "detail_eye": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\details\\detail_eye.png",
+      "bytes": 223696,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "CAM_Detail_Eye"
+    },
+    "detail_nose": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\details\\detail_nose.png",
+      "bytes": 229826,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "CAM_Detail_Nose"
+    },
+    "detail_mouth": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\details\\detail_mouth.png",
+      "bytes": 229750,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "CAM_Detail_Mouth"
+    },
+    "detail_ear": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\details\\detail_ear.png",
+      "bytes": 229575,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "CAM_Detail_Ear"
+    },
+    "detail_hand": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\details\\detail_hand.png",
+      "bytes": 233514,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "CAM_Detail_Hand"
+    },
+    "topology_face_wire": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\topology\\topology_face_wire.png",
+      "bytes": 377722,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "CAM_Face_45"
+    },
+    "topology_body_wire": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\topology\\topology_body_wire.png",
+      "bytes": 300813,
+      "resolution": [
+        480,
+        720
+      ],
+      "camera": "CAM_Full_Front"
+    },
+    "uv_layout": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\uv\\uv_layout.svg",
+      "format": "SVG",
+      "bytes": 2476136
+    },
+    "skin_clay_comparison": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\skin_test\\skin_clay_face_45.png",
+      "bytes": 212635,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "CAM_Face_45"
+    },
+    "skin_cc0_face_45": {
+      "path": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\skin_test\\skin_cc0_face_45.png",
+      "bytes": 242310,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "CAM_Face_45"
+    }
+  }
+}

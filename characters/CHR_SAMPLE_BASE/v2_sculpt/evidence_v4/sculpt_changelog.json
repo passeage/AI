@@ -1,0 +1,359 @@
+{
+  "blend": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\CHR_SCULPT_v4.blend",
+  "blender": "5.0.0",
+  "intensity": 1.4,
+  "fields": {
+    "clavicle_ridge": {
+      "amp_mm": 11.9,
+      "affected_verts": 522
+    },
+    "supraclavicular_fossa": {
+      "amp_mm": -9.8,
+      "affected_verts": 1261
+    },
+    "sternocleidomastoid": {
+      "amp_mm": 8.4,
+      "affected_verts": 514
+    },
+    "trapezius_slope": {
+      "amp_mm": 12.6,
+      "affected_verts": 2601
+    },
+    "deltoid_cap": {
+      "amp_mm": 18.2,
+      "affected_verts": 3176
+    },
+    "sternal_notch": {
+      "amp_mm": -7.0,
+      "affected_verts": 224
+    },
+    "pectoralis_major": {
+      "amp_mm": 19.6,
+      "affected_verts": 3459
+    },
+    "pectoralis_inferior_fold": {
+      "amp_mm": -6.3,
+      "affected_verts": 154
+    },
+    "sternum_groove": {
+      "amp_mm": -7.7,
+      "affected_verts": 3259
+    },
+    "serratus": {
+      "amp_mm": 7.0,
+      "affected_verts": 1205
+    },
+    "scapula_ridge": {
+      "amp_mm": 10.5,
+      "affected_verts": 1170
+    },
+    "latissimus_dorsi": {
+      "amp_mm": 11.9,
+      "affected_verts": 2268
+    },
+    "erector_spinae_groove": {
+      "amp_mm": -7.7,
+      "affected_verts": 1000
+    },
+    "rectus_abdominis": {
+      "amp_mm": 7.28,
+      "affected_verts": 1967
+    },
+    "linea_alba": {
+      "amp_mm": -3.92,
+      "affected_verts": 724
+    },
+    "external_oblique": {
+      "amp_mm": 5.88,
+      "affected_verts": 2135
+    },
+    "iliac_crest": {
+      "amp_mm": 8.4,
+      "affected_verts": 770
+    },
+    "inguinal_crease": {
+      "amp_mm": -4.9,
+      "affected_verts": 228
+    },
+    "biceps": {
+      "amp_mm": 7.0,
+      "affected_verts": 1487
+    },
+    "triceps": {
+      "amp_mm": 5.88,
+      "affected_verts": 1327
+    },
+    "brachioradialis": {
+      "amp_mm": 5.6,
+      "affected_verts": 454
+    },
+    "olecranon": {
+      "amp_mm": 3.92,
+      "affected_verts": 104
+    },
+    "wrist_taper": {
+      "amp_mm": -3.5,
+      "affected_verts": 0
+    },
+    "vastus_lateralis": {
+      "amp_mm": 8.4,
+      "affected_verts": 2714
+    },
+    "vastus_medialis": {
+      "amp_mm": 7.0,
+      "affected_verts": 1133
+    },
+    "patella": {
+      "amp_mm": 7.0,
+      "affected_verts": 214
+    },
+    "hamstring": {
+      "amp_mm": 6.72,
+      "affected_verts": 1794
+    },
+    "gastrocnemius": {
+      "amp_mm": 9.8,
+      "affected_verts": 1547
+    },
+    "achilles_tendon": {
+      "amp_mm": 3.92,
+      "affected_verts": 87
+    },
+    "medial_malleolus": {
+      "amp_mm": 4.2,
+      "affected_verts": 0
+    },
+    "brow_ridge": {
+      "amp_mm": 6.3,
+      "affected_verts": 1206
+    },
+    "glabella": {
+      "amp_mm": 3.08,
+      "affected_verts": 759
+    },
+    "orbital_rim_upper": {
+      "amp_mm": 3.92,
+      "affected_verts": 585
+    },
+    "zygomatic_arch": {
+      "amp_mm": 5.88,
+      "affected_verts": 4084
+    },
+    "nasal_bridge": {
+      "amp_mm": 7.7,
+      "affected_verts": 1562
+    },
+    "nasal_tip": {
+      "amp_mm": 8.4,
+      "affected_verts": 924
+    },
+    "nasal_alae": {
+      "amp_mm": 5.04,
+      "affected_verts": 973
+    },
+    "nasolabial_fold": {
+      "amp_mm": -3.08,
+      "affected_verts": 1119
+    },
+    "philtrum": {
+      "amp_mm": -2.24,
+      "affected_verts": 785
+    },
+    "upper_lip": {
+      "amp_mm": 4.2,
+      "affected_verts": 794
+    },
+    "lower_lip": {
+      "amp_mm": 4.48,
+      "affected_verts": 631
+    },
+    "mouth_line": {
+      "amp_mm": -2.52,
+      "affected_verts": 252
+    },
+    "mental_protuberance": {
+      "amp_mm": 5.88,
+      "affected_verts": 1169
+    },
+    "jaw_angle": {
+      "amp_mm": 4.2,
+      "affected_verts": 1525
+    },
+    "ear_helix": {
+      "amp_mm": 3.36,
+      "affected_verts": 497
+    },
+    "knuckle_ridge": {
+      "amp_mm": 2.52,
+      "affected_verts": 0
+    },
+    "thenar_eminence": {
+      "amp_mm": 2.52,
+      "affected_verts": 0
+    },
+    "foot_arch": {
+      "amp_mm": 2.8,
+      "affected_verts": 221
+    },
+    "toe_ridge": {
+      "amp_mm": 1.96,
+      "affected_verts": 1077
+    },
+    "clavicle_crisp_ridge": {
+      "amp_mm": 14.0,
+      "affected_verts": 142
+    },
+    "deltopectoral_groove": {
+      "amp_mm": -9.8,
+      "affected_verts": 178
+    },
+    "pectoralis_low_plane": {
+      "amp_mm": 15.4,
+      "affected_verts": 1238
+    },
+    "pectoralis_inferior_crease_v4": {
+      "amp_mm": -9.1,
+      "affected_verts": 78
+    },
+    "scapular_spine": {
+      "amp_mm": 10.5,
+      "affected_verts": 187
+    },
+    "rectus_tendinous_inscription": {
+      "amp_mm": -4.9,
+      "affected_verts": 0
+    },
+    "linea_alba_v4": {
+      "amp_mm": -5.6,
+      "affected_verts": 24
+    },
+    "iliac_crest_v4": {
+      "amp_mm": 11.2,
+      "affected_verts": 86
+    },
+    "vastus Medialis_teardrop": {
+      "amp_mm": 9.8,
+      "affected_verts": 652
+    },
+    "patellar_tendon_groove": {
+      "amp_mm": -5.6,
+      "affected_verts": 171
+    },
+    "gastrocnemius_medial_head": {
+      "amp_mm": 8.4,
+      "affected_verts": 493
+    },
+    "brow_arch_v4": {
+      "amp_mm": 5.6,
+      "affected_verts": 221
+    },
+    "lower_eyelid_rim": {
+      "amp_mm": 3.5,
+      "affected_verts": 1546
+    },
+    "nasal_alar_crease": {
+      "amp_mm": -2.8,
+      "affected_verts": 789
+    },
+    "mentolabial_sulcus": {
+      "amp_mm": -3.5,
+      "affected_verts": 361
+    }
+  },
+  "structure": {
+    "verts": 19158,
+    "faces": 18486,
+    "quads": 18486,
+    "quad_ratio": 1.0,
+    "nonmanifold_edges": 0,
+    "boundary_edges": 784,
+    "degenerate_faces": 0,
+    "uv_layers": [
+      "UVMap"
+    ],
+    "materials": [
+      "CHR_SAMPLE_BaseMesh.body",
+      "CHR_SAMPLE_BaseMesh.nipple",
+      "CHR_SAMPLE_BaseMesh.lips",
+      "CHR_SAMPLE_BaseMesh.fingernails",
+      "CHR_SAMPLE_BaseMesh.toenails",
+      "CHR_SAMPLE_BaseMesh.ears",
+      "CHR_SAMPLE_BaseMesh.genitals"
+    ],
+    "multires": "MULTIRES_LEVEL_1",
+    "eyes": {
+      "CHR_SAMPLE_Eye_R": [
+        0.034,
+        -0.118,
+        1.5604
+      ],
+      "CHR_SAMPLE_Eye_L": [
+        -0.034,
+        -0.118,
+        1.5604
+      ]
+    }
+  },
+  "evidence": {
+    "full_front": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\full_body\\full_front.png",
+      "bytes": 257535
+    },
+    "full_side": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\full_body\\full_side.png",
+      "bytes": 243325
+    },
+    "full_back": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\full_body\\full_back.png",
+      "bytes": 255338
+    },
+    "face_front": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\face\\face_front.png",
+      "bytes": 238678
+    },
+    "face_45": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\face\\face_45.png",
+      "bytes": 232486
+    },
+    "face_side": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\face\\face_side.png",
+      "bytes": 228010
+    },
+    "detail_eye": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\details\\detail_eye.png",
+      "bytes": 215963
+    },
+    "detail_nose": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\details\\detail_nose.png",
+      "bytes": 227626
+    },
+    "detail_mouth": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\details\\detail_mouth.png",
+      "bytes": 224417
+    },
+    "detail_ear": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\details\\detail_ear.png",
+      "bytes": 220519
+    },
+    "detail_hand": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\details\\detail_hand.png",
+      "bytes": 222178
+    },
+    "sculpt_shoulder_neck": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\sculpt_regions\\sculpt_shoulder_neck.png",
+      "bytes": 271708
+    },
+    "sculpt_chest_front": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\sculpt_regions\\sculpt_chest_front.png",
+      "bytes": 269784
+    },
+    "sculpt_back": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\sculpt_regions\\sculpt_back.png",
+      "bytes": 272429
+    },
+    "sculpt_foot": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\v2_sculpt\\evidence_v4\\sculpt_regions\\sculpt_foot.png",
+      "bytes": 191683
+    }
+  }
+}

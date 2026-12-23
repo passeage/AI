@@ -1,0 +1,139 @@
+{
+  "generated_utc": "2026-12-23T08:52:58.474915+00:00",
+  "blend_file": "C:\\Users\\Admin\\WorkBuddy\\2026-12-23-14-06-56\\route_rebuild\\sample_base_v3\\CHR_SAMPLE_BASE.blend",
+  "blender_version": "5.0.0",
+  "counts": {
+    "meshes": 3,
+    "armatures": 0,
+    "materials": 10
+  },
+  "summary": {
+    "passed": 4,
+    "failed": 2,
+    "blockers": 1,
+    "major_failures": 0,
+    "manual_review_items": 2
+  },
+  "checks": [
+    {
+      "name": "uv_layers_present",
+      "passed": true,
+      "detail": "Missing: []",
+      "severity": "MAJOR",
+      "category": "UV"
+    },
+    {
+      "name": "uv_bounds_0_1",
+      "passed": true,
+      "detail": "Out-of-range: []",
+      "severity": "MAJOR",
+      "category": "UV"
+    },
+    {
+      "name": "uv_unexpected_overlap",
+      "passed": true,
+      "detail": "Unexpected overlaps: []",
+      "severity": "MAJOR",
+      "category": "UV"
+    },
+    {
+      "name": "uv_intentional_stack_review",
+      "passed": true,
+      "detail": "Mirrored/stacked/capped need manual review: ['CHR_SAMPLE_BaseMesh']",
+      "severity": "MANUAL_REVIEW",
+      "category": "UV"
+    },
+    {
+      "name": "armature_exists",
+      "passed": false,
+      "detail": "No armature",
+      "severity": "BLOCKER",
+      "category": "RIG"
+    },
+    {
+      "name": "extreme_pose_set_8",
+      "passed": false,
+      "detail": "Skipped or no armature",
+      "severity": "MANUAL_REVIEW",
+      "category": "POSE"
+    }
+  ],
+  "uv_details": [
+    {
+      "object": "CHR_SAMPLE_BaseMesh",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0092,
+            0.9935
+          ],
+          "bounds_v": [
+            0.0096,
+            0.9922
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 36972,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": false,
+          "capped": true,
+          "verdict": "MANUAL_REVIEW"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_SAMPLE_Eye_L",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0202,
+            0.9782
+          ],
+          "bounds_v": [
+            0.0228,
+            0.5069
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 1088,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    },
+    {
+      "object": "CHR_SAMPLE_Eye_R",
+      "layers": [
+        {
+          "name": "UVMap",
+          "bounds_u": [
+            0.0202,
+            0.9782
+          ],
+          "bounds_v": [
+            0.0228,
+            0.5069
+          ],
+          "out_of_range_loops": 0,
+          "uv_triangles": 1088,
+          "overlap_pairs": 0,
+          "identical_stacked_pairs": 0,
+          "intentional_mirror_or_allowlisted": true,
+          "capped": false,
+          "verdict": "PASS"
+        }
+      ],
+      "capped": false
+    }
+  ],
+  "weight_details": [],
+  "rig_details": null,
+  "pose_details": {},
+  "artistic_approval": "NOT_GRANTED_BY_MACHINE_CHECK"
+}

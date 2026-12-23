@@ -1,5 +1,12 @@
 # 更新日志
 
+## 0.4.0 - 2026-12-23（人体精细雕刻与面部精修）
+- 建立版本保护：`characters/CHR_SAMPLE_BASE/v1_initial/`（只读初版，SHA256 记录于 `VERSIONS.md`）与 `v2_sculpt/`（独立精修目录，未覆盖初版）。
+- 新增 `blender/scripts/sculpt_refine.py`：在现有 19,158 顶点 / 100% 四边面连续网格上以 60+ 解剖连续影响场沿法线雕刻（肩颈锁骨、胸背、腰腹骨盆、四肢、手足、眉弓/眶缘/鼻/唇/下颌/耳廓），加 Multires Level 1；禁止球体堆叠与几何拼接。
+- 迭代 v2→v3→v4：修正眼球前凸与虹膜方向、强化胸肌下缘/锁骨/三角肌沟等正负体块并增加掠射雕塑光；保留全部中间版本。
+- 输出 15 项 v4 证据图（全身三视图、面部三视图、眼/鼻/嘴/耳/手特写、肩颈/胸背/足特写）+ 4 张雕刻前后对比图 + 网格结构报告与验收报告。
+- 视觉验收结论：结构 PASS（0 非流形/0 退化/100% 四边面）；**电影级解剖与面部精修 FAIL**，眼窝虹膜对位/眼睑包裹、人工雕刻体块与皮肤微细节仍待人工完成，见 `v2_sculpt/reports/SCULPT_ACCEPTANCE.md`。
+
 ## 0.3.0 - 2026-12-23（技术路线纠偏：基础人体优先）
 - 废弃程序化 loft/tube/sphere 人体拼接路线；诊断文档 `docs/route/PHASE_1_DIAGNOSIS.md`，保留 CHR_001/CHR_002/CHR_003 全部历史文件。
 - 实测并选定新基础人体路线 `docs/route/PHASE_2_TOOLCHAIN.md`：MPFB2 v2.0.18（隔离扩展安装，100% 四边面 19,158 顶点、1,477 形态目标、163 骨内置 rig）+ Blender Studio Human Base Meshes v1.4.1 CC0（99.8% 四边面写实人体/雕刻头模/眼球）+ MakeHuman `skins02_cc0` 皮肤；新增 `blender/scripts/mpfb_bootstrap.py`。
