@@ -7,6 +7,8 @@ param(
 $ErrorActionPreference = "Stop"
 $SkillNames = @(
     "character-production",
+    "character-modeling",
+    "character-rigging",
     "human-anatomy",
     "face-sculpting",
     "topology-retopology",
