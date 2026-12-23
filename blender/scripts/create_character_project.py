@@ -187,6 +187,8 @@ def _main_impl():
 def main():
     opt = parse_args()
     project = os.path.abspath(opt.output)
+    global PROJECT_DIR_CREATED
+    PROJECT_DIR_CREATED = False
     try:
         _main_impl()
     except Exception:
