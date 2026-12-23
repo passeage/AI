@@ -1,28 +1,28 @@
 ---
 name: human-anatomy
-description: Build believable human body proportions, anatomy and silhouettes for photorealistic Blender characters.
+description: 人体解剖与比例验收：骨骼标志、肌肉体块、关节、手足与轮廓的视觉与测量检查。
 ---
-# Human Anatomy for Photorealistic Characters
+# human-anatomy
 
-## Reference and proportion setup
-- Establish a consistent real-world scale and a neutral A-pose or relaxed T-pose.
-- Record total height, head units, shoulder width, pelvis width, limb lengths, hand and foot scale. Treat common proportion charts as starting references, not universal biological rules.
-- Define age range, body composition, posture, handedness and asymmetry from the brief.
-- Use front, side and three-quarter references with matched perspective before judging proportions.
+## 定位与硬约束
+保证角色结构在中性 A-pose 与动作下都成立，避免用皮肤细节掩盖结构错误。
 
-## Form construction
-- Block primary masses first: rib cage, pelvis, skull, shoulder girdle, upper/lower limbs, hands and feet.
-- Respect skeletal landmarks: clavicles, sternum, rib cage, iliac crest, patella, malleoli, elbows and wrists.
-- Build muscle volumes as forms that wrap around the skeleton and respond to pose. Avoid drawing isolated muscle balloons.
-- Check the silhouette in flat lighting and from front, side, back and three-quarter views.
-- Keep joint shapes plausible in both neutral and bent poses. Do not optimize only for a static beauty pose.
+> **禁止**：不得用 loft/tube/sphere 等程序化几何拼接冒充专业人体建模；不得把 MPFB 默认生成模型或任何未雕刻基础网格标记为电影级成品。程序脚本只负责自动化操作、数据检查、批处理和证据归档。
 
-## Photorealism checks
-- Preserve natural asymmetry; avoid mirrored facial and body details unless deliberately stylized.
-- Validate hand anatomy, finger lengths, thumb opposition, foot arch, knee direction and shoulder range.
-- Skin detail must follow scale and anatomy. Pores and wrinkles cannot compensate for incorrect structure.
-- Use a neutral gray clay pass before material look development.
-- Compare against licensed, appropriately scoped references; record source URLs and usage terms.
+## 输入
+基础人体 .blend、角色规格中的身高/头身比/体型、正侧背三视图。
 
-## Output
-Provide proportion sheet, anatomy notes, approved silhouette render, editable base mesh and unresolved anatomy issues. Clearly distinguish sculpted detail from geometry and displacement.
+## 输出
+比例测量表、解剖 landmark 标注图、正侧背 Clay 审查图、人工验收结论。
+
+## 使用工具（已在本机 Blender 5.0 实测）
+Blender 5.0 测量工具、Clay 材质、正交相机三视图；MPFB 基础网格与 Blender Studio 写实基础网格对照。
+
+## 执行步骤
+1. 测量头身比、肩宽、骨盆宽、肘/膝/腕/踝高度 → 2. 检查锁骨、胸廓、髂嵴、髌骨、踝、肘、腕标志 → 3. 检查手足指趾与足弓 → 4. 中性灰 Clay 正/侧/背/3/4 渲染 → 5. 人工逐项签字。
+
+## 验收标准
+比例符合规格，关节位置合理，体块自然且有轻微不对称，无膨胀肌块或关节塌陷；人工 PASS。
+
+## 失败处理
+比例或解剖错误 → 返回 base-mesh-generation 重调或进入 body-sculpting 修正，禁止靠贴图掩盖。

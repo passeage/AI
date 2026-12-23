@@ -18,13 +18,18 @@ if ([string]::IsNullOrWhiteSpace($RepoRoot)) {
 }
 $SkillNames = @(
     "character-production",
-    "character-modeling",
-    "character-rigging",
+    "base-mesh-generation",
     "human-anatomy",
+    "body-sculpting",
     "face-sculpting",
+    "facial-features",
     "topology-retopology",
-    "clothing-hair",
-    "character-lookdev",
+    "uv-baking",
+    "skin-pbr",
+    "clothing-cloth",
+    "hair-grooming",
+    "character-rigging",
+    "facial-expressions",
     "character-quality-audit"
 )
 if (-not (Test-Path -LiteralPath $InstallRoot)) {

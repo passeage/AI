@@ -1,5 +1,13 @@
 # 更新日志
 
+## 0.3.0 - 2026-12-23（技术路线纠偏：基础人体优先）
+- 废弃程序化 loft/tube/sphere 人体拼接路线；诊断文档 `docs/route/PHASE_1_DIAGNOSIS.md`，保留 CHR_001/CHR_002/CHR_003 全部历史文件。
+- 实测并选定新基础人体路线 `docs/route/PHASE_2_TOOLCHAIN.md`：MPFB2 v2.0.18（隔离扩展安装，100% 四边面 19,158 顶点、1,477 形态目标、163 骨内置 rig）+ Blender Studio Human Base Meshes v1.4.1 CC0（99.8% 四边面写实人体/雕刻头模/眼球）+ MakeHuman `skins02_cc0` 皮肤；新增 `blender/scripts/mpfb_bootstrap.py`。
+- 重建 14 个人物生产 Skills（v2，输入/输出/工具/步骤/验收/失败处理齐备，禁止程序化拼接冒充专业建模）；旧 Skills 备份至 `backup/skills_v1/` 与 `backup/workbuddy_skills_v1/`；更新安装脚本与索引。
+- 新增 `blender/scripts/build_sample_base.py`，完成单一基础人体+面部样板（`docs/route/PHASE_4_SAMPLE_ACCEPTANCE.md`）：16 项证据图（全身三视图、面部三视图、眼/鼻/嘴/耳/手特写、拓扑线框、UV SVG、Clay/CC0 皮肤对照）。样板作为雕刻基础 PASS，但眼窝虹膜对位/眉毛/皮肤微细节未达电影级 → **FAIL，禁止进入服装/绑定/批量生产**。
+- 重写 `workflows/photorealistic-character/WORKFLOW.md` v3：Stage 2–9 基础人体优先流程 + 8 类人工视觉质量门禁（每项证据图/自动结果/人工结论/PASS-FAIL）；明确机器审计通过 != 电影级通过。
+- 第三方下载资产不纳入 Git，复现来源与哈希见 `third_party/README.md`。
+
 ## 0.2.0 - 2026-12-23
 - 同步并回归 GitHub 修复（ISS-01~04）：脚手架补建 `project/` 且仅回滚本次新建目录、验证器按资产后缀区分角色与影棚、安装脚本兼容 PowerShell 5.1 `-File` 默认路径。
 - 新增 `blender/scripts/pose_test_suite.py`（统一 8 姿态：T/A/Arms_Up/Arms_Forward/Elbow_Bend/Deep_Squat/Single_Leg_Lift/Torso_Twist）。

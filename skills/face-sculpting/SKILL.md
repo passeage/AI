@@ -1,29 +1,28 @@
 ---
 name: face-sculpting
-description: Create identity-consistent, anatomically plausible photorealistic heads and facial expressions for Blender characters.
+description: 面部雕刻与身份锚点：颅骨、额、眉弓、颧骨、下颌与中性表情的整体塑造。
 ---
-# Face Sculpting and Identity
+# face-sculpting
 
-## Identity design
-Create an identity sheet before sculpting: front, profile, three-quarter and neutral expression. Record stable anchors including skull silhouette, forehead, brow ridge, eye spacing, eyelid shape, nose bridge/tip/alar width, cheekbone, jaw/chin, mouth width, ears, hairline and distinctive non-sensitive design features.
+## 定位与硬约束
+建立可识别、跨视角稳定的面部身份；与 facial-features 协作完成五官结构。
 
-## Sculpt sequence
-1. Establish cranium and jaw masses; check profile and three-quarter silhouette.
-2. Place eye sockets and eyeballs before refining eyelids. Model upper/lower lids wrapping the eyeball, tear duct and canthus.
-3. Build nose from bridge, tip, alae and nostril openings; avoid a pasted-on nose shape.
-4. Shape lips around the mouth opening with clear upper/lower lip volumes and corners.
-5. Integrate cheek, nasolabial region, chin and ears into the skull planes.
-6. Add secondary forms only after proportions are approved.
-7. Add pores, fine wrinkles and microdetail last, with scale appropriate to camera distance.
+> **禁止**：不得用 loft/tube/sphere 等程序化几何拼接冒充专业人体建模；不得把 MPFB 默认生成模型或任何未雕刻基础网格标记为电影级成品。程序脚本只负责自动化操作、数据检查、批处理和证据归档。
 
-## Expression readiness
-- Define neutral, blink, smile, frown, jaw open and speech shapes as needed.
-- Test combinations for pinching, volume loss, lip intersections and eyelid clipping.
-- Keep identity anchors stable between expressions and camera angles.
-- For dialogue work, prioritize mouth topology and a predictable phoneme/viseme strategy.
+## 输入
+通过比例验收的头部基础网格（优先 `GEO-head_sculpting_realistic` 或 MPFB 头面）、身份锚点表。
 
-## Eyes and teeth
-Eyes need separate eyeball, iris, pupil, cornea/highlight strategy and wetline details where appropriate. Teeth should be a coherent dental arch, not a single white block. Avoid over-white materials.
+## 输出
+头部高模 .blend、正面/侧面/45° 近景 Clay 图、身份锚点测量表、人工验收结论。
 
-## Validation
-Review neutral face in diffuse gray clay, soft frontal light and three-quarter key light. Check silhouette, eye direction, facial symmetry/asymmetry, mouth closure, eyelid contact and expression deformation. Deliver identity-anchor notes and expression test renders.
+## 使用工具（已在本机 Blender 5.0 实测）
+Blender 5.0 Sculpt + Multires、对称/镜像雕刻、Clay 渲染；MPFB 面部形态目标仅作初始比例参考。
+
+## 执行步骤
+1. 建立颅骨/下颌/颧骨/额部大形 → 2. 确定眼距、眉线、鼻根、口裂与下颌线锚点 → 3. 细化颊部、鼻唇沟、颏部与皮肤起伏 → 4. 正/侧/45° 近景 Clay 对比 → 5. 人工签字。
+
+## 验收标准
+身份锚点稳定，三视图一致，面部体块可信，无明显程序化对称僵硬感；人工 PASS。
+
+## 失败处理
+身份漂移、面部扁平或解剖错误 → 退回大形阶段重雕，不得进入重拓扑。

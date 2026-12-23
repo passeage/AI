@@ -1,0 +1,7624 @@
+{
+  "blend": "D:\\AI_Studio\\AI\\third_party\\human-base-meshes-bundle-v1.4.1\\human_base_meshes_bundle.blend",
+  "blender": "5.0.0",
+  "objects": [
+    {
+      "name": "Skull - Realistic",
+      "verts": 11684,
+      "faces": 11634,
+      "quads": 11634,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MULTIRES"
+      ],
+      "dimensions": [
+        0.15,
+        0.212,
+        0.226
+      ]
+    },
+    {
+      "name": "Skull - Planar",
+      "verts": 900,
+      "faces": 898,
+      "quads": 898,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.139,
+        0.203,
+        0.215
+      ]
+    },
+    {
+      "name": "GEO-body_male_realistic",
+      "verts": 10582,
+      "faces": 10590,
+      "quads": 10570,
+      "tris": 20,
+      "quad_ratio": 0.998,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MULTIRES"
+      ],
+      "dimensions": [
+        0.881,
+        0.29,
+        1.69
+      ]
+    },
+    {
+      "name": "Jaw - Stylized ",
+      "verts": 6566,
+      "faces": 6308,
+      "quads": 6308,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.077,
+        0.102,
+        0.063
+      ]
+    },
+    {
+      "name": "Jaw - Realistic",
+      "verts": 5294,
+      "faces": 5058,
+      "quads": 5002,
+      "tris": 4,
+      "quad_ratio": 0.989,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.075,
+        0.102,
+        0.058
+      ]
+    },
+    {
+      "name": "Head - Planar",
+      "verts": 318,
+      "faces": 316,
+      "quads": 316,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MULTIRES"
+      ],
+      "dimensions": [
+        0.168,
+        0.212,
+        0.225
+      ]
+    },
+    {
+      "name": "Head - Generic Topology",
+      "verts": 318,
+      "faces": 316,
+      "quads": 316,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.172,
+        0.224,
+        0.234
+      ]
+    },
+    {
+      "name": "Hand - Stylized ",
+      "verts": 871,
+      "faces": 880,
+      "quads": 858,
+      "tris": 22,
+      "quad_ratio": 0.975,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.133,
+        0.068,
+        0.235
+      ]
+    },
+    {
+      "name": "Hand  - Realistic",
+      "verts": 831,
+      "faces": 820,
+      "quads": 819,
+      "tris": 0,
+      "quad_ratio": 0.999,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MULTIRES"
+      ],
+      "dimensions": [
+        0.15,
+        0.065,
+        0.283
+      ]
+    },
+    {
+      "name": "GEO-toe_ring_primitive_female_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.045,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-toe_ring_primitive_female_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.045,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-toe_ring_male_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.019,
+        0.044,
+        0.024
+      ]
+    },
+    {
+      "name": "GEO-toe_ring_male_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.019,
+        0.044,
+        0.024
+      ]
+    },
+    {
+      "name": "GEO-toe_ring_male_primitive_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.045,
+        0.022
+      ]
+    },
+    {
+      "name": "GEO-toe_ring_male_primitive_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.045,
+        0.022
+      ]
+    },
+    {
+      "name": "GEO-toe_ring_female_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.034,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-toe_ring_female_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.034,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-toe_pinky_primitive_female_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.015,
+        0.038,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-toe_pinky_primitive_female_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.015,
+        0.038,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-toe_pinky_male_primitive_stylized.R",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.046,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-toe_pinky_male_primitive_stylized.L",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.046,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-toe_pinky_male_primitive_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.015,
+        0.04,
+        0.017
+      ]
+    },
+    {
+      "name": "GEO-toe_pinky_male_primitive_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.015,
+        0.04,
+        0.017
+      ]
+    },
+    {
+      "name": "GEO-toe_pinky_female_primitive_stylized.R",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.035,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-toe_pinky_female_primitive_stylized.L",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.035,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-toe_middle_primitive_female_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.044,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-toe_middle_primitive_female_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.044,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-toe_middle_male_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.023,
+        0.051,
+        0.03
+      ]
+    },
+    {
+      "name": "GEO-toe_middle_male_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.023,
+        0.051,
+        0.03
+      ]
+    },
+    {
+      "name": "GEO-toe_middle_male_primitive_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.044,
+        0.024
+      ]
+    },
+    {
+      "name": "GEO-toe_middle_male_primitive_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.044,
+        0.024
+      ]
+    },
+    {
+      "name": "GEO-toe_middle_female_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.017,
+        0.043,
+        0.029
+      ]
+    },
+    {
+      "name": "GEO-toe_middle_female_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.017,
+        0.043,
+        0.029
+      ]
+    },
+    {
+      "name": "GEO-toe_index_primitive_female_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.045,
+        0.027
+      ]
+    },
+    {
+      "name": "GEO-toe_index_primitive_female_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.045,
+        0.027
+      ]
+    },
+    {
+      "name": "GEO-toe_index_male_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.027,
+        0.056,
+        0.033
+      ]
+    },
+    {
+      "name": "GEO-toe_index_male_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.027,
+        0.056,
+        0.033
+      ]
+    },
+    {
+      "name": "GEO-toe_index_male_primitive_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.017,
+        0.045,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-toe_index_male_primitive_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.017,
+        0.045,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-toe_index_female_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.02,
+        0.05,
+        0.032
+      ]
+    },
+    {
+      "name": "GEO-toe_index_female_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.02,
+        0.05,
+        0.032
+      ]
+    },
+    {
+      "name": "GEO-toe_big_primitive_female_realistic.R",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.03,
+        0.063,
+        0.03
+      ]
+    },
+    {
+      "name": "GEO-toe_big_primitive_female_realistic.L",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.03,
+        0.063,
+        0.03
+      ]
+    },
+    {
+      "name": "GEO-toe_big_male_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.036,
+        0.071,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-toe_big_male_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.036,
+        0.071,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-toe_big_female_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.029,
+        0.061,
+        0.034
+      ]
+    },
+    {
+      "name": "GEO-toe_big_female_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.029,
+        0.061,
+        0.034
+      ]
+    },
+    {
+      "name": "GEO-thumb_primitive_female_realistic.R",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.07,
+        0.025,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-thumb_primitive_female_realistic.L",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.07,
+        0.025,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-thumb_male_primitive_stylized.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.096,
+        0.046,
+        0.037
+      ]
+    },
+    {
+      "name": "GEO-thumb_male_primitive_stylized.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.096,
+        0.046,
+        0.037
+      ]
+    },
+    {
+      "name": "GEO-thumb_male_primitive_realistic.R",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.071,
+        0.026,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-thumb_male_primitive_realistic.L",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.071,
+        0.026,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-thumb_female_primitive_stylized.R",
+      "verts": 59,
+      "faces": 58,
+      "quads": 56,
+      "tris": 2,
+      "quad_ratio": 0.966,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.075,
+        0.029,
+        0.03
+      ]
+    },
+    {
+      "name": "GEO-thumb_female_primitive_stylized.L",
+      "verts": 59,
+      "faces": 58,
+      "quads": 56,
+      "tris": 2,
+      "quad_ratio": 0.966,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.075,
+        0.029,
+        0.03
+      ]
+    },
+    {
+      "name": "GEO-teo_big_male_primitive_realistic.R",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.029,
+        0.062,
+        0.029
+      ]
+    },
+    {
+      "name": "GEO-teo_big_male_primitive_realistic.L",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.029,
+        0.062,
+        0.029
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_t3",
+      "verts": 274,
+      "faces": 254,
+      "quads": 254,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.028,
+        0.059,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_t12",
+      "verts": 266,
+      "faces": 247,
+      "quads": 247,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.04,
+        0.083,
+        0.071
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_t11",
+      "verts": 266,
+      "faces": 247,
+      "quads": 247,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.04,
+        0.083,
+        0.071
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_t1",
+      "verts": 274,
+      "faces": 254,
+      "quads": 254,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.027,
+        0.058,
+        0.04
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_9",
+      "verts": 266,
+      "faces": 247,
+      "quads": 247,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.034,
+        0.085,
+        0.05
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_8",
+      "verts": 266,
+      "faces": 247,
+      "quads": 247,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.034,
+        0.085,
+        0.05
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_7",
+      "verts": 266,
+      "faces": 247,
+      "quads": 247,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.034,
+        0.085,
+        0.05
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_6",
+      "verts": 266,
+      "faces": 247,
+      "quads": 247,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.034,
+        0.085,
+        0.05
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_5",
+      "verts": 274,
+      "faces": 254,
+      "quads": 254,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.028,
+        0.059,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_4",
+      "verts": 274,
+      "faces": 254,
+      "quads": 254,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.028,
+        0.059,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_2",
+      "verts": 274,
+      "faces": 254,
+      "quads": 254,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.028,
+        0.059,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_thoracic_10",
+      "verts": 266,
+      "faces": 247,
+      "quads": 247,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.041,
+        0.082,
+        0.06
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l5",
+      "verts": 259,
+      "faces": 241,
+      "quads": 241,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.038,
+        0.093,
+        0.068
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l4.5",
+      "verts": 58,
+      "faces": 50,
+      "quads": 50,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.024,
+        0.031,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l4",
+      "verts": 256,
+      "faces": 238,
+      "quads": 238,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.045,
+        0.099,
+        0.063
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l3.5",
+      "verts": 58,
+      "faces": 50,
+      "quads": 50,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.024,
+        0.031,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l3",
+      "verts": 256,
+      "faces": 238,
+      "quads": 238,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.044,
+        0.086,
+        0.067
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l2.5",
+      "verts": 58,
+      "faces": 50,
+      "quads": 50,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.024,
+        0.031,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l2",
+      "verts": 256,
+      "faces": 238,
+      "quads": 238,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.044,
+        0.086,
+        0.067
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l1.5",
+      "verts": 58,
+      "faces": 50,
+      "quads": 50,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.024,
+        0.031,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_lumbar_l1",
+      "verts": 256,
+      "faces": 238,
+      "quads": 238,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.044,
+        0.086,
+        0.067
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_cervical_c7",
+      "verts": 306,
+      "faces": 289,
+      "quads": 289,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.056,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_cervical_c6",
+      "verts": 306,
+      "faces": 289,
+      "quads": 289,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.056,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_cervical_c5",
+      "verts": 306,
+      "faces": 289,
+      "quads": 289,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.056,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_cervical_c4",
+      "verts": 306,
+      "faces": 289,
+      "quads": 289,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.056,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_cervical_c3",
+      "verts": 306,
+      "faces": 289,
+      "quads": 289,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.056,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_cervical_c2",
+      "verts": 297,
+      "faces": 279,
+      "quads": 279,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.024,
+        0.056,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-skeletion.spine_cervical_c1",
+      "verts": 179,
+      "faces": 172,
+      "quads": 172,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.026,
+        0.043,
+        0.018
+      ]
+    },
+    {
+      "name": "GEO-skeletion.skull",
+      "verts": 11684,
+      "faces": 11634,
+      "quads": 11634,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.142,
+        0.2,
+        0.214
+      ]
+    },
+    {
+      "name": "GEO-skeletion.shoulder_scapula.R",
+      "verts": 384,
+      "faces": 382,
+      "quads": 382,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.118,
+        0.095,
+        0.149
+      ]
+    },
+    {
+      "name": "GEO-skeletion.shoulder_scapula.L",
+      "verts": 384,
+      "faces": 382,
+      "quads": 382,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.118,
+        0.095,
+        0.149
+      ]
+    },
+    {
+      "name": "GEO-skeletion.sacral",
+      "verts": 590,
+      "faces": 569,
+      "quads": 569,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.058,
+        0.085,
+        0.118
+      ]
+    },
+    {
+      "name": "GEO-skeletion.ripcage",
+      "verts": 2135,
+      "faces": 2084,
+      "quads": 2084,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.147,
+        0.214,
+        0.339
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.thumb.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.019,
+        0.029,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.thumb.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.019,
+        0.029,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.ring.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.013,
+        0.017,
+        0.04
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.ring.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.013,
+        0.017,
+        0.04
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.middle.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.025,
+        0.043
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.middle.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.025,
+        0.043
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.little.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.014,
+        0.013,
+        0.029
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.little.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.014,
+        0.013,
+        0.029
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.index.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.014,
+        0.022,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.index.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.014,
+        0.022,
+        0.036
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.5.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.026,
+        0.01
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.5.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.016,
+        0.026,
+        0.01
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.4.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.017,
+        0.026,
+        0.01
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.4.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.017,
+        0.026,
+        0.01
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.3.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.018,
+        0.03,
+        0.013
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.3.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.018,
+        0.03,
+        0.013
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.2.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.018,
+        0.035,
+        0.013
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.2.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.018,
+        0.035,
+        0.013
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.1.R",
+      "verts": 94,
+      "faces": 92,
+      "quads": 92,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.04,
+        0.023
+      ]
+    },
+    {
+      "name": "GEO-skeletion.proximal.1.L",
+      "verts": 94,
+      "faces": 92,
+      "quads": 92,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.04,
+        0.023
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.ring.R",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.014,
+        0.014,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.ring.L",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.014,
+        0.014,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.middle.R",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.015,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.middle.L",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.015,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.little.R",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.009,
+        0.019
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.little.L",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.009,
+        0.019
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.index.R",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.015,
+        0.023
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.index.L",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.015,
+        0.023
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.5.R",
+      "verts": 54,
+      "faces": 52,
+      "quads": 52,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.01,
+        0.013,
+        0.009
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.5.L",
+      "verts": 54,
+      "faces": 52,
+      "quads": 52,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.01,
+        0.013,
+        0.009
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.4.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.013,
+        0.015,
+        0.011
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.4.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.013,
+        0.015,
+        0.011
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.3.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.014,
+        0.02,
+        0.012
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.3.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.014,
+        0.02,
+        0.012
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.2.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.013,
+        0.021,
+        0.012
+      ]
+    },
+    {
+      "name": "GEO-skeletion.middle.2.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.013,
+        0.021,
+        0.012
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.5.R",
+      "verts": 99,
+      "faces": 97,
+      "quads": 97,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.03,
+        0.07,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.5.L",
+      "verts": 99,
+      "faces": 97,
+      "quads": 97,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.03,
+        0.07,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.4.R",
+      "verts": 107,
+      "faces": 105,
+      "quads": 105,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.026,
+        0.07,
+        0.037
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.4.L",
+      "verts": 107,
+      "faces": 105,
+      "quads": 105,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.026,
+        0.07,
+        0.037
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.3.R",
+      "verts": 107,
+      "faces": 105,
+      "quads": 105,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.073,
+        0.045
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.3.L",
+      "verts": 107,
+      "faces": 105,
+      "quads": 105,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.073,
+        0.045
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.2.R",
+      "verts": 107,
+      "faces": 105,
+      "quads": 105,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.02,
+        0.076,
+        0.059
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.2.L",
+      "verts": 107,
+      "faces": 105,
+      "quads": 105,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.02,
+        0.076,
+        0.059
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.1.R",
+      "verts": 142,
+      "faces": 140,
+      "quads": 140,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.027,
+        0.073,
+        0.055
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metatarsal.1.L",
+      "verts": 142,
+      "faces": 140,
+      "quads": 140,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.027,
+        0.073,
+        0.055
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.thumb.R",
+      "verts": 100,
+      "faces": 98,
+      "quads": 98,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.018,
+        0.042,
+        0.033
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.thumb.L",
+      "verts": 100,
+      "faces": 98,
+      "quads": 98,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.018,
+        0.042,
+        0.033
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.ring.R",
+      "verts": 86,
+      "faces": 84,
+      "quads": 84,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.03,
+        0.026,
+        0.065
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.ring.L",
+      "verts": 86,
+      "faces": 84,
+      "quads": 84,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.03,
+        0.026,
+        0.065
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.middle.R",
+      "verts": 86,
+      "faces": 84,
+      "quads": 84,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.03,
+        0.032,
+        0.068
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.middle.L",
+      "verts": 86,
+      "faces": 84,
+      "quads": 84,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.03,
+        0.032,
+        0.068
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.little.R",
+      "verts": 86,
+      "faces": 84,
+      "quads": 84,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.019,
+        0.059
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.little.L",
+      "verts": 86,
+      "faces": 84,
+      "quads": 84,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.025,
+        0.019,
+        0.059
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.index.R",
+      "verts": 86,
+      "faces": 84,
+      "quads": 84,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.029,
+        0.039,
+        0.066
+      ]
+    },
+    {
+      "name": "GEO-skeletion.metacarpal.index.L",
+      "verts": 86,
+      "faces": 84,
+      "quads": 84,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.029,
+        0.039,
+        0.066
+      ]
+    },
+    {
+      "name": "GEO-skeletion.leg_tibula.R",
+      "verts": 242,
+      "faces": 240,
+      "quads": 240,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.083,
+        0.078,
+        0.417
+      ]
+    },
+    {
+      "name": "GEO-skeletion.leg_tibula.L",
+      "verts": 242,
+      "faces": 240,
+      "quads": 240,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.083,
+        0.078,
+        0.417
+      ]
+    },
+    {
+      "name": "GEO-skeletion.leg_patella.R",
+      "verts": 35,
+      "faces": 33,
+      "quads": 33,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.04,
+        0.022,
+        0.047
+      ]
+    },
+    {
+      "name": "GEO-skeletion.leg_patella.L",
+      "verts": 35,
+      "faces": 33,
+      "quads": 33,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.04,
+        0.022,
+        0.047
+      ]
+    },
+    {
+      "name": "GEO-skeletion.leg_fibula.R",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.035,
+        0.044,
+        0.405
+      ]
+    },
+    {
+      "name": "GEO-skeletion.leg_fibula.L",
+      "verts": 102,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.035,
+        0.044,
+        0.405
+      ]
+    },
+    {
+      "name": "GEO-skeletion.leg_femur.R",
+      "verts": 291,
+      "faces": 289,
+      "quads": 289,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.092,
+        0.077,
+        0.466
+      ]
+    },
+    {
+      "name": "GEO-skeletion.leg_femur.L",
+      "verts": 291,
+      "faces": 289,
+      "quads": 289,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.092,
+        0.077,
+        0.466
+      ]
+    },
+    {
+      "name": "GEO-skeletion.hip",
+      "verts": 648,
+      "faces": 648,
+      "quads": 648,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.144,
+        0.162,
+        0.217
+      ]
+    },
+    {
+      "name": "GEO-skeletion.hand_center.R",
+      "verts": 530,
+      "faces": 516,
+      "quads": 516,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.036,
+        0.061,
+        0.043
+      ]
+    },
+    {
+      "name": "GEO-skeletion.hand_center.L",
+      "verts": 530,
+      "faces": 516,
+      "quads": 516,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.036,
+        0.061,
+        0.043
+      ]
+    },
+    {
+      "name": "GEO-skeletion.foot_talus.R",
+      "verts": 139,
+      "faces": 137,
+      "quads": 137,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.046,
+        0.065,
+        0.04
+      ]
+    },
+    {
+      "name": "GEO-skeletion.foot_talus.L",
+      "verts": 139,
+      "faces": 137,
+      "quads": 137,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.046,
+        0.065,
+        0.04
+      ]
+    },
+    {
+      "name": "GEO-skeletion.foot_center.R",
+      "verts": 255,
+      "faces": 245,
+      "quads": 245,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.062,
+        0.06,
+        0.058
+      ]
+    },
+    {
+      "name": "GEO-skeletion.foot_center.L",
+      "verts": 255,
+      "faces": 245,
+      "quads": 245,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.062,
+        0.06,
+        0.058
+      ]
+    },
+    {
+      "name": "GEO-skeletion.foot_calcaneus.R",
+      "verts": 85,
+      "faces": 83,
+      "quads": 83,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.056,
+        0.079,
+        0.059
+      ]
+    },
+    {
+      "name": "GEO-skeletion.foot_calcaneus.L",
+      "verts": 85,
+      "faces": 83,
+      "quads": 83,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.056,
+        0.079,
+        0.059
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.thumb.R",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.013,
+        0.018,
+        0.018
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.thumb.L",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.013,
+        0.018,
+        0.018
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.ring.R",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.009,
+        0.017
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.ring.L",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.009,
+        0.017
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.middle.R",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.011,
+        0.01,
+        0.017
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.middle.L",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.011,
+        0.01,
+        0.017
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.little.R",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.01,
+        0.007,
+        0.013
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.little.L",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.01,
+        0.007,
+        0.013
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.index.R",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.01,
+        0.016
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.index.L",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.01,
+        0.016
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.5.R",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.008,
+        0.013,
+        0.008
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.5.L",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.008,
+        0.013,
+        0.008
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.4.R",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.011,
+        0.016,
+        0.008
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.4.L",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.011,
+        0.016,
+        0.008
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.3.R",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.011,
+        0.016,
+        0.008
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.3.L",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.011,
+        0.016,
+        0.008
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.2.R",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.011,
+        0.016,
+        0.008
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.2.L",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.011,
+        0.016,
+        0.008
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.1.R",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.019,
+        0.03,
+        0.016
+      ]
+    },
+    {
+      "name": "GEO-skeletion.distal.1.L",
+      "verts": 64,
+      "faces": 62,
+      "quads": 62,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.019,
+        0.03,
+        0.016
+      ]
+    },
+    {
+      "name": "GEO-skeletion.coccygeal",
+      "verts": 75,
+      "faces": 63,
+      "quads": 63,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MIRROR",
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.012,
+        0.03,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-skeletion.clavicle.R",
+      "verts": 78,
+      "faces": 76,
+      "quads": 76,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.159,
+        0.058,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-skeletion.clavicle.L",
+      "verts": 78,
+      "faces": 76,
+      "quads": 76,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.159,
+        0.058,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-skeletion.arm_ulna.R",
+      "verts": 204,
+      "faces": 202,
+      "quads": 202,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.086,
+        0.098,
+        0.224
+      ]
+    },
+    {
+      "name": "GEO-skeletion.arm_ulna.L",
+      "verts": 204,
+      "faces": 202,
+      "quads": 202,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.086,
+        0.098,
+        0.224
+      ]
+    },
+    {
+      "name": "GEO-skeletion.arm_radius.R",
+      "verts": 178,
+      "faces": 176,
+      "quads": 176,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.111,
+        0.098,
+        0.241
+      ]
+    },
+    {
+      "name": "GEO-skeletion.arm_radius.L",
+      "verts": 178,
+      "faces": 176,
+      "quads": 176,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.111,
+        0.098,
+        0.241
+      ]
+    },
+    {
+      "name": "GEO-skeletion.arm_humerus.R",
+      "verts": 337,
+      "faces": 335,
+      "quads": 335,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.203,
+        0.083,
+        0.315
+      ]
+    },
+    {
+      "name": "GEO-skeletion.arm_humerus.L",
+      "verts": 337,
+      "faces": 335,
+      "quads": 335,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.203,
+        0.083,
+        0.315
+      ]
+    },
+    {
+      "name": "GEO-shoulder_primitive_female_realistic.R",
+      "verts": 44,
+      "faces": 42,
+      "quads": 42,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.187,
+        0.135,
+        0.13
+      ]
+    },
+    {
+      "name": "GEO-shoulder_primitive_female_realistic.L",
+      "verts": 44,
+      "faces": 42,
+      "quads": 42,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.187,
+        0.135,
+        0.13
+      ]
+    },
+    {
+      "name": "GEO-shoulder_male_primitive_stylized.R",
+      "verts": 34,
+      "faces": 32,
+      "quads": 32,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.205,
+        0.157,
+        0.141
+      ]
+    },
+    {
+      "name": "GEO-shoulder_male_primitive_stylized.L",
+      "verts": 34,
+      "faces": 32,
+      "quads": 32,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.205,
+        0.157,
+        0.141
+      ]
+    },
+    {
+      "name": "GEO-shoulder_male_primitive_realistic.R",
+      "verts": 44,
+      "faces": 42,
+      "quads": 42,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.193,
+        0.154,
+        0.128
+      ]
+    },
+    {
+      "name": "GEO-shoulder_male_primitive_realistic.L",
+      "verts": 44,
+      "faces": 42,
+      "quads": 42,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.193,
+        0.154,
+        0.128
+      ]
+    },
+    {
+      "name": "GEO-shoulder_female_primitive_stylized.R",
+      "verts": 44,
+      "faces": 42,
+      "quads": 42,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.163,
+        0.108,
+        0.096
+      ]
+    },
+    {
+      "name": "GEO-shoulder_female_primitive_stylized.L",
+      "verts": 44,
+      "faces": 42,
+      "quads": 42,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.163,
+        0.108,
+        0.096
+      ]
+    },
+    {
+      "name": "GEO-pelvis_male_primitive_stylized",
+      "verts": 78,
+      "faces": 76,
+      "quads": 76,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.285,
+        0.218,
+        0.204
+      ]
+    },
+    {
+      "name": "GEO-pelvis_male_primitive_realistic",
+      "verts": 182,
+      "faces": 180,
+      "quads": 180,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.329,
+        0.262,
+        0.225
+      ]
+    },
+    {
+      "name": "GEO-pelvis_female_primitive_stylized",
+      "verts": 182,
+      "faces": 180,
+      "quads": 180,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.298,
+        0.195,
+        0.213
+      ]
+    },
+    {
+      "name": "GEO-pelvis_female_primitive_realistic",
+      "verts": 182,
+      "faces": 180,
+      "quads": 180,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.337,
+        0.249,
+        0.242
+      ]
+    },
+    {
+      "name": "GEO-nose_primitve_female_realistic",
+      "verts": 192,
+      "faces": 190,
+      "quads": 190,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.038,
+        0.054,
+        0.055
+      ]
+    },
+    {
+      "name": "GEO-nose_primitve",
+      "verts": 192,
+      "faces": 190,
+      "quads": 190,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.034,
+        0.051,
+        0.055
+      ]
+    },
+    {
+      "name": "GEO-nose_male_primitive_stylized",
+      "verts": 197,
+      "faces": 196,
+      "quads": 190,
+      "tris": 4,
+      "quad_ratio": 0.969,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.056,
+        0.067,
+        0.07
+      ]
+    },
+    {
+      "name": "GEO-nose_male_primitive_realistic",
+      "verts": 192,
+      "faces": 190,
+      "quads": 190,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.038,
+        0.052,
+        0.057
+      ]
+    },
+    {
+      "name": "GEO-nose_female_primitive_stylized",
+      "verts": 192,
+      "faces": 190,
+      "quads": 190,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.049,
+        0.057,
+        0.068
+      ]
+    },
+    {
+      "name": "GEO-nose_bridge_primitve_female_realistic",
+      "verts": 110,
+      "faces": 108,
+      "quads": 108,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.044,
+        0.024,
+        0.046
+      ]
+    },
+    {
+      "name": "GEO-nose_bridge_primitve",
+      "verts": 110,
+      "faces": 108,
+      "quads": 108,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.044,
+        0.025,
+        0.046
+      ]
+    },
+    {
+      "name": "GEO-nose_bridge_male_primitive_stylized",
+      "verts": 110,
+      "faces": 108,
+      "quads": 108,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.079,
+        0.047,
+        0.084
+      ]
+    },
+    {
+      "name": "GEO-nose_bridge_male_primitive_realistic",
+      "verts": 110,
+      "faces": 108,
+      "quads": 108,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.044,
+        0.024,
+        0.046
+      ]
+    },
+    {
+      "name": "GEO-nose_bridge_female_primitive_stylized",
+      "verts": 54,
+      "faces": 52,
+      "quads": 52,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.087,
+        0.045,
+        0.081
+      ]
+    },
+    {
+      "name": "GEO-neck_primitive_female_realistic",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.179,
+        0.174,
+        0.187
+      ]
+    },
+    {
+      "name": "GEO-neck_male_primitive_stylized",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.172,
+        0.166,
+        0.188
+      ]
+    },
+    {
+      "name": "GEO-neck_male_primitive_realistic",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.217,
+        0.174,
+        0.203
+      ]
+    },
+    {
+      "name": "GEO-neck_female_primitive_stylized",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.144,
+        0.132,
+        0.172
+      ]
+    },
+    {
+      "name": "GEO-leg_upper_primitive_female_realistic.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.187,
+        0.19,
+        0.527
+      ]
+    },
+    {
+      "name": "GEO-leg_upper_primitive_female_realistic.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.187,
+        0.19,
+        0.527
+      ]
+    },
+    {
+      "name": "GEO-leg_upper_male_primitive_stylized.R",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.176,
+        0.179,
+        0.503
+      ]
+    },
+    {
+      "name": "GEO-leg_upper_male_primitive_stylized.L",
+      "verts": 66,
+      "faces": 64,
+      "quads": 64,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.176,
+        0.179,
+        0.503
+      ]
+    },
+    {
+      "name": "GEO-leg_upper_male_primitive_realistic.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.202,
+        0.219,
+        0.53
+      ]
+    },
+    {
+      "name": "GEO-leg_upper_male_primitive_realistic.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.202,
+        0.219,
+        0.53
+      ]
+    },
+    {
+      "name": "GEO-leg_upper_female_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.17,
+        0.193,
+        0.509
+      ]
+    },
+    {
+      "name": "GEO-leg_upper_female_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.17,
+        0.193,
+        0.509
+      ]
+    },
+    {
+      "name": "GEO-leg_lower_primitive_female_realistic.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.124,
+        0.16,
+        0.468
+      ]
+    },
+    {
+      "name": "GEO-leg_lower_primitive_female_realistic.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.124,
+        0.16,
+        0.468
+      ]
+    },
+    {
+      "name": "GEO-leg_lower_male_primitive_stylized.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.153,
+        0.191,
+        0.485
+      ]
+    },
+    {
+      "name": "GEO-leg_lower_male_primitive_stylized.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.153,
+        0.191,
+        0.485
+      ]
+    },
+    {
+      "name": "GEO-leg_lower_male_primitive_realistic.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.142,
+        0.181,
+        0.46
+      ]
+    },
+    {
+      "name": "GEO-leg_lower_male_primitive_realistic.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.142,
+        0.181,
+        0.46
+      ]
+    },
+    {
+      "name": "GEO-leg_lower_female_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.126,
+        0.161,
+        0.487
+      ]
+    },
+    {
+      "name": "GEO-leg_lower_female_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.126,
+        0.161,
+        0.487
+      ]
+    },
+    {
+      "name": "GEO-head_stylized.eye.R",
+      "verts": 802,
+      "faces": 832,
+      "quads": 768,
+      "tris": 64,
+      "quad_ratio": 0.923,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.077,
+        0.073,
+        0.077
+      ]
+    },
+    {
+      "name": "GEO-head_stylized.eye.L",
+      "verts": 802,
+      "faces": 832,
+      "quads": 768,
+      "tris": 64,
+      "quad_ratio": 0.923,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.077,
+        0.073,
+        0.077
+      ]
+    },
+    {
+      "name": "GEO-head_stylized",
+      "verts": 4118,
+      "faces": 4134,
+      "quads": 4098,
+      "tris": 36,
+      "quad_ratio": 0.991,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.28,
+        0.277,
+        0.376
+      ]
+    },
+    {
+      "name": "GEO-head_sculpting_realistic.sclera.R",
+      "verts": 546,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.038,
+        0.037,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-head_sculpting_realistic.sclera.L",
+      "verts": 546,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.038,
+        0.037,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-head_sculpting_realistic.iris.R",
+      "verts": 400,
+      "faces": 400,
+      "quads": 400,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.019,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "name": "GEO-head_sculpting_realistic.iris.L",
+      "verts": 400,
+      "faces": 400,
+      "quads": 400,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.019,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "name": "GEO-head_sculpting_realistic",
+      "verts": 3307,
+      "faces": 3300,
+      "quads": 3268,
+      "tris": 20,
+      "quad_ratio": 0.99,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MULTIRES"
+      ],
+      "dimensions": [
+        0.293,
+        0.273,
+        0.404
+      ]
+    },
+    {
+      "name": "GEO-head_primitve",
+      "verts": 266,
+      "faces": 264,
+      "quads": 264,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.145,
+        0.208,
+        0.231
+      ]
+    },
+    {
+      "name": "GEO-head_primitive_female_realistic",
+      "verts": 266,
+      "faces": 264,
+      "quads": 264,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.159,
+        0.208,
+        0.222
+      ]
+    },
+    {
+      "name": "GEO-head_male_primitive_stylized",
+      "verts": 266,
+      "faces": 264,
+      "quads": 264,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.215,
+        0.263,
+        0.306
+      ]
+    },
+    {
+      "name": "GEO-head_male_primitive_realistic",
+      "verts": 266,
+      "faces": 264,
+      "quads": 264,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.163,
+        0.215,
+        0.235
+      ]
+    },
+    {
+      "name": "GEO-head_female_primitive_stylized",
+      "verts": 266,
+      "faces": 264,
+      "quads": 264,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.214,
+        0.249,
+        0.281
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic.sclera.R",
+      "verts": 546,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.038,
+        0.037,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic.sclera.L",
+      "verts": 546,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.038,
+        0.037,
+        0.038
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic.iris.R",
+      "verts": 400,
+      "faces": 400,
+      "quads": 400,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.019,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic.iris.L",
+      "verts": 400,
+      "faces": 400,
+      "quads": 400,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.019,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic",
+      "verts": 3242,
+      "faces": 3234,
+      "quads": 3206,
+      "tris": 18,
+      "quad_ratio": 0.991,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MULTIRES"
+      ],
+      "dimensions": [
+        0.304,
+        0.274,
+        0.412
+      ]
+    },
+    {
+      "name": "GEO-hand_primitive_female_realistic.R",
+      "verts": 113,
+      "faces": 111,
+      "quads": 111,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.124,
+        0.111,
+        0.057
+      ]
+    },
+    {
+      "name": "GEO-hand_primitive_female_realistic.L",
+      "verts": 113,
+      "faces": 111,
+      "quads": 111,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.124,
+        0.111,
+        0.057
+      ]
+    },
+    {
+      "name": "GEO-hand_male_primitive_stylized.R",
+      "verts": 113,
+      "faces": 111,
+      "quads": 111,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.15,
+        0.135,
+        0.071
+      ]
+    },
+    {
+      "name": "GEO-hand_male_primitive_stylized.L",
+      "verts": 113,
+      "faces": 111,
+      "quads": 111,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.15,
+        0.135,
+        0.071
+      ]
+    },
+    {
+      "name": "GEO-hand_male_primitive_realistic.R",
+      "verts": 113,
+      "faces": 111,
+      "quads": 111,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.126,
+        0.11,
+        0.059
+      ]
+    },
+    {
+      "name": "GEO-hand_male_primitive_realistic.L",
+      "verts": 113,
+      "faces": 111,
+      "quads": 111,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.126,
+        0.11,
+        0.059
+      ]
+    },
+    {
+      "name": "GEO-hand_female_primitive_stylized.R",
+      "verts": 113,
+      "faces": 111,
+      "quads": 111,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.111,
+        0.099,
+        0.049
+      ]
+    },
+    {
+      "name": "GEO-hand_female_primitive_stylized.L",
+      "verts": 113,
+      "faces": 111,
+      "quads": 111,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.111,
+        0.099,
+        0.049
+      ]
+    },
+    {
+      "name": "GEO-foot_primitive_female_realistic.R",
+      "verts": 121,
+      "faces": 119,
+      "quads": 119,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.09,
+        0.203,
+        0.103
+      ]
+    },
+    {
+      "name": "GEO-foot_primitive_female_realistic.L",
+      "verts": 121,
+      "faces": 119,
+      "quads": 119,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.09,
+        0.203,
+        0.103
+      ]
+    },
+    {
+      "name": "GEO-foot_male_primitive_stylized.R",
+      "verts": 121,
+      "faces": 119,
+      "quads": 119,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.121,
+        0.216,
+        0.114
+      ]
+    },
+    {
+      "name": "GEO-foot_male_primitive_stylized.L",
+      "verts": 121,
+      "faces": 119,
+      "quads": 119,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.121,
+        0.216,
+        0.114
+      ]
+    },
+    {
+      "name": "GEO-foot_female_primitive_stylized.R",
+      "verts": 121,
+      "faces": 119,
+      "quads": 119,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.094,
+        0.186,
+        0.087
+      ]
+    },
+    {
+      "name": "GEO-foot_female_primitive_stylized.L",
+      "verts": 121,
+      "faces": 119,
+      "quads": 119,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.094,
+        0.186,
+        0.087
+      ]
+    },
+    {
+      "name": "GEO-foot.005_male_primitive_realistic.R",
+      "verts": 121,
+      "faces": 119,
+      "quads": 119,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.103,
+        0.211,
+        0.124
+      ]
+    },
+    {
+      "name": "GEO-foot.005_male_primitive_realistic.L",
+      "verts": 121,
+      "faces": 119,
+      "quads": 119,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.103,
+        0.211,
+        0.124
+      ]
+    },
+    {
+      "name": "GEO-finger_ring_primitive_female_realistic.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.088,
+        0.019,
+        0.024
+      ]
+    },
+    {
+      "name": "GEO-finger_ring_primitive_female_realistic.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.088,
+        0.019,
+        0.024
+      ]
+    },
+    {
+      "name": "GEO-finger_ring_male_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.112,
+        0.032,
+        0.035
+      ]
+    },
+    {
+      "name": "GEO-finger_ring_male_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.112,
+        0.032,
+        0.035
+      ]
+    },
+    {
+      "name": "GEO-finger_ring_male_primitive_realistic.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.088,
+        0.019,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-finger_ring_male_primitive_realistic.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.088,
+        0.019,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-finger_ring_female_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.08,
+        0.023,
+        0.031
+      ]
+    },
+    {
+      "name": "GEO-finger_ring_female_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.08,
+        0.023,
+        0.031
+      ]
+    },
+    {
+      "name": "GEO-finger_pinky_primitive_female_realistic.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.074,
+        0.018,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-finger_pinky_primitive_female_realistic.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.074,
+        0.018,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-finger_pinky_male_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.091,
+        0.026,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-finger_pinky_male_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.091,
+        0.026,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-finger_pinky_male_primitive_realistic.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.074,
+        0.017,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-finger_pinky_male_primitive_realistic.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.074,
+        0.017,
+        0.02
+      ]
+    },
+    {
+      "name": "GEO-finger_pinky_female_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.068,
+        0.019,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-finger_pinky_female_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.068,
+        0.019,
+        0.026
+      ]
+    },
+    {
+      "name": "GEO-finger_middle_primitive_female_realistic.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.093,
+        0.02,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-finger_middle_primitive_female_realistic.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.093,
+        0.02,
+        0.025
+      ]
+    },
+    {
+      "name": "GEO-finger_middle_male_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.116,
+        0.033,
+        0.035
+      ]
+    },
+    {
+      "name": "GEO-finger_middle_male_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.116,
+        0.033,
+        0.035
+      ]
+    },
+    {
+      "name": "GEO-finger_middle_male_primitive_realistic.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.093,
+        0.019,
+        0.029
+      ]
+    },
+    {
+      "name": "GEO-finger_middle_male_primitive_realistic.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.093,
+        0.019,
+        0.029
+      ]
+    },
+    {
+      "name": "GEO-finger_middle_female_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.023,
+        0.032
+      ]
+    },
+    {
+      "name": "GEO-finger_middle_female_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.023,
+        0.032
+      ]
+    },
+    {
+      "name": "GEO-finger_index_primitive_female_realistic.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.09,
+        0.021,
+        0.023
+      ]
+    },
+    {
+      "name": "GEO-finger_index_primitive_female_realistic.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.09,
+        0.021,
+        0.023
+      ]
+    },
+    {
+      "name": "GEO-finger_index_male_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.108,
+        0.032,
+        0.034
+      ]
+    },
+    {
+      "name": "GEO-finger_index_male_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.108,
+        0.032,
+        0.034
+      ]
+    },
+    {
+      "name": "GEO-finger_index_male_primitive_realistic.R",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.089,
+        0.02,
+        0.024
+      ]
+    },
+    {
+      "name": "GEO-finger_index_male_primitive_realistic.L",
+      "verts": 82,
+      "faces": 80,
+      "quads": 80,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.089,
+        0.02,
+        0.024
+      ]
+    },
+    {
+      "name": "GEO-finger_index_female_primitive_stylized.R",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.08,
+        0.024,
+        0.03
+      ]
+    },
+    {
+      "name": "GEO-finger_index_female_primitive_stylized.L",
+      "verts": 74,
+      "faces": 72,
+      "quads": 72,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.08,
+        0.024,
+        0.03
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_primitve_female_realistic.R",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.084,
+        0.083,
+        0.075
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_primitve_female_realistic.L",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.084,
+        0.083,
+        0.075
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_primitve.R",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.082,
+        0.078
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_primitve.L",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.082,
+        0.078
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_male_primitive_stylized.R",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.082,
+        0.078
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_male_primitive_stylized.L",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.082,
+        0.078
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_male_primitive_realistic.R",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.084,
+        0.083,
+        0.075
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_male_primitive_realistic.L",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.084,
+        0.083,
+        0.075
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_female_primitive_stylized.R",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.081,
+        0.078
+      ]
+    },
+    {
+      "name": "GEO-eyelid_upper_female_primitive_stylized.L",
+      "verts": 131,
+      "faces": 129,
+      "quads": 129,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.081,
+        0.078
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_primitve_female_realistic.R",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.084,
+        0.052
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_primitve_female_realistic.L",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.084,
+        0.052
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_primitve.R",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.082,
+        0.053
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_primitve.L",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.082,
+        0.053
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_male_primitive_stylized.R",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.082,
+        0.053
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_male_primitive_stylized.L",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.082,
+        0.053
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_male_primitive_realistic.R",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.084,
+        0.052
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_male_primitive_realistic.L",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.084,
+        0.052
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_female_primitive_stylized.R",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.081,
+        0.053
+      ]
+    },
+    {
+      "name": "GEO-eyelid_lower_female_primitive_stylized.L",
+      "verts": 98,
+      "faces": 96,
+      "quads": 96,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.085,
+        0.081,
+        0.053
+      ]
+    },
+    {
+      "name": "GEO-eye_primitve_female_realistic.R",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_primitve_female_realistic.L",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_primitve.R",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_primitve.L",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_male_primitive_stylized.R",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_male_primitive_stylized.L",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_male_primitive_realistic.R",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_male_primitive_realistic.L",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_female_primitive_stylized.R",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-eye_female_primitive_stylized.L",
+      "verts": 162,
+      "faces": 176,
+      "quads": 144,
+      "tris": 32,
+      "quad_ratio": 0.818,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.072,
+        0.07,
+        0.072
+      ]
+    },
+    {
+      "name": "GEO-ear_primitve_female_realistic.R",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.042,
+        0.057,
+        0.089
+      ]
+    },
+    {
+      "name": "GEO-ear_primitve_female_realistic.L",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.042,
+        0.057,
+        0.089
+      ]
+    },
+    {
+      "name": "GEO-ear_primitve.R",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.048,
+        0.055,
+        0.088
+      ]
+    },
+    {
+      "name": "GEO-ear_primitve.L",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.048,
+        0.055,
+        0.088
+      ]
+    },
+    {
+      "name": "GEO-ear_male_primitive_stylized.R",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.05,
+        0.057,
+        0.086
+      ]
+    },
+    {
+      "name": "GEO-ear_male_primitive_stylized.L",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.05,
+        0.057,
+        0.086
+      ]
+    },
+    {
+      "name": "GEO-ear_male_primitive_realistic.R",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.042,
+        0.057,
+        0.089
+      ]
+    },
+    {
+      "name": "GEO-ear_male_primitive_realistic.L",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.042,
+        0.057,
+        0.089
+      ]
+    },
+    {
+      "name": "GEO-ear_female_primitive_stylized.R",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.05,
+        0.052,
+        0.078
+      ]
+    },
+    {
+      "name": "GEO-ear_female_primitive_stylized.L",
+      "verts": 96,
+      "faces": 94,
+      "quads": 94,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.05,
+        0.052,
+        0.078
+      ]
+    },
+    {
+      "name": "GEO-chest_primitive_female_realistic",
+      "verts": 194,
+      "faces": 192,
+      "quads": 192,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.296,
+        0.221,
+        0.348
+      ]
+    },
+    {
+      "name": "GEO-chest_male_primitive_stylized",
+      "verts": 194,
+      "faces": 192,
+      "quads": 192,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.357,
+        0.252,
+        0.365
+      ]
+    },
+    {
+      "name": "GEO-chest_male_primitive_realistic",
+      "verts": 194,
+      "faces": 192,
+      "quads": 192,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.408,
+        0.269,
+        0.367
+      ]
+    },
+    {
+      "name": "GEO-chest_female_primitive_stylized",
+      "verts": 194,
+      "faces": 192,
+      "quads": 192,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.223,
+        0.191,
+        0.26
+      ]
+    },
+    {
+      "name": "GEO-breasts_primitive_female_realistic",
+      "verts": 104,
+      "faces": 100,
+      "quads": 100,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.282,
+        0.125,
+        0.18
+      ]
+    },
+    {
+      "name": "GEO-breast_female_primitive_stylized.R",
+      "verts": 52,
+      "faces": 50,
+      "quads": 50,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.097,
+        0.096,
+        0.142
+      ]
+    },
+    {
+      "name": "GEO-breast_female_primitive_stylized.L",
+      "verts": 52,
+      "faces": 50,
+      "quads": 50,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.097,
+        0.096,
+        0.142
+      ]
+    },
+    {
+      "name": "GEO-body_male_stylized.eye.R",
+      "verts": 802,
+      "faces": 832,
+      "quads": 768,
+      "tris": 64,
+      "quad_ratio": 0.923,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.077,
+        0.074,
+        0.077
+      ]
+    },
+    {
+      "name": "GEO-body_male_stylized.eye.L",
+      "verts": 802,
+      "faces": 832,
+      "quads": 768,
+      "tris": 64,
+      "quad_ratio": 0.923,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.077,
+        0.074,
+        0.077
+      ]
+    },
+    {
+      "name": "GEO-body_male_stylized",
+      "verts": 12502,
+      "faces": 12500,
+      "quads": 12500,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.879,
+        0.308,
+        1.798
+      ]
+    },
+    {
+      "name": "GEO-body_male_realistic.eye.R",
+      "verts": 546,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.028,
+        0.028,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-body_male_realistic.eye.L",
+      "verts": 546,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.028,
+        0.028,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-body_female_stylized.eye.R",
+      "verts": 802,
+      "faces": 832,
+      "quads": 768,
+      "tris": 64,
+      "quad_ratio": 0.923,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.077,
+        0.074,
+        0.077
+      ]
+    },
+    {
+      "name": "GEO-body_female_stylized.eye.L",
+      "verts": 802,
+      "faces": 832,
+      "quads": 768,
+      "tris": 64,
+      "quad_ratio": 0.923,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.077,
+        0.074,
+        0.077
+      ]
+    },
+    {
+      "name": "GEO-body_female_stylized",
+      "verts": 12502,
+      "faces": 12500,
+      "quads": 12500,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.721,
+        0.273,
+        1.617
+      ]
+    },
+    {
+      "name": "GEO-body_female_realistic.eye.R",
+      "verts": 546,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.028,
+        0.028,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-body_female_realistic.eye.L",
+      "verts": 546,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.028,
+        0.028,
+        0.028
+      ]
+    },
+    {
+      "name": "GEO-body_female_realistic",
+      "verts": 10582,
+      "faces": 10590,
+      "quads": 10570,
+      "tris": 20,
+      "quad_ratio": 0.998,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MULTIRES"
+      ],
+      "dimensions": [
+        0.842,
+        0.283,
+        1.639
+      ]
+    },
+    {
+      "name": "GEO-belly_primitive_female_realistic",
+      "verts": 182,
+      "faces": 180,
+      "quads": 180,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.263,
+        0.195,
+        0.299
+      ]
+    },
+    {
+      "name": "GEO-belly_male_primitive_stylized",
+      "verts": 78,
+      "faces": 76,
+      "quads": 76,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.252,
+        0.206,
+        0.236
+      ]
+    },
+    {
+      "name": "GEO-belly_male_primitive_realistic",
+      "verts": 182,
+      "faces": 180,
+      "quads": 180,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.313,
+        0.215,
+        0.304
+      ]
+    },
+    {
+      "name": "GEO-belly_female_primitive_stylized",
+      "verts": 182,
+      "faces": 180,
+      "quads": 180,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.215,
+        0.161,
+        0.251
+      ]
+    },
+    {
+      "name": "GEO-arm_upper_primitive_female_realistic.R",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.297,
+        0.097,
+        0.083
+      ]
+    },
+    {
+      "name": "GEO-arm_upper_primitive_female_realistic.L",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.297,
+        0.097,
+        0.083
+      ]
+    },
+    {
+      "name": "GEO-arm_upper_male_primitive_stylized.R",
+      "verts": 34,
+      "faces": 32,
+      "quads": 32,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.291,
+        0.131,
+        0.111
+      ]
+    },
+    {
+      "name": "GEO-arm_upper_male_primitive_stylized.L",
+      "verts": 34,
+      "faces": 32,
+      "quads": 32,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.291,
+        0.131,
+        0.111
+      ]
+    },
+    {
+      "name": "GEO-arm_upper_male_primitive_realistic.R",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.293,
+        0.12,
+        0.12
+      ]
+    },
+    {
+      "name": "GEO-arm_upper_male_primitive_realistic.L",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.293,
+        0.12,
+        0.12
+      ]
+    },
+    {
+      "name": "GEO-arm_upper_female_primitive_stylized.R",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.225,
+        0.088,
+        0.209
+      ]
+    },
+    {
+      "name": "GEO-arm_upper_female_primitive_stylized.L",
+      "verts": 50,
+      "faces": 48,
+      "quads": 48,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.225,
+        0.088,
+        0.209
+      ]
+    },
+    {
+      "name": "GEO-arm_lower_primitive_female_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.288,
+        0.07,
+        0.086
+      ]
+    },
+    {
+      "name": "GEO-arm_lower_primitive_female_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.288,
+        0.07,
+        0.086
+      ]
+    },
+    {
+      "name": "GEO-arm_lower_male_primitive_stylized.R",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.301,
+        0.104,
+        0.122
+      ]
+    },
+    {
+      "name": "GEO-arm_lower_male_primitive_stylized.L",
+      "verts": 42,
+      "faces": 40,
+      "quads": 40,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.301,
+        0.104,
+        0.122
+      ]
+    },
+    {
+      "name": "GEO-arm_lower_male_primitive_realistic.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.299,
+        0.114,
+        0.1
+      ]
+    },
+    {
+      "name": "GEO-arm_lower_male_primitive_realistic.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.299,
+        0.114,
+        0.1
+      ]
+    },
+    {
+      "name": "GEO-arm_lower_female_primitive_stylized.R",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.256,
+        0.074,
+        0.076
+      ]
+    },
+    {
+      "name": "GEO-arm_lower_female_primitive_stylized.L",
+      "verts": 58,
+      "faces": 56,
+      "quads": 56,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions": [
+        0.256,
+        0.074,
+        0.076
+      ]
+    },
+    {
+      "name": "Foot - Stylized ",
+      "verts": 786,
+      "faces": 798,
+      "quads": 770,
+      "tris": 28,
+      "quad_ratio": 0.965,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.1,
+        0.237,
+        0.108
+      ]
+    },
+    {
+      "name": "Foot - Realistic",
+      "verts": 1497,
+      "faces": 1481,
+      "quads": 1480,
+      "tris": 0,
+      "quad_ratio": 0.999,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [
+        "MULTIRES"
+      ],
+      "dimensions": [
+        0.091,
+        0.236,
+        0.178
+      ]
+    },
+    {
+      "name": "Eye - Stylized",
+      "verts": 802,
+      "faces": 832,
+      "quads": 768,
+      "tris": 64,
+      "quad_ratio": 0.923,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.077,
+        0.073,
+        0.077
+      ]
+    },
+    {
+      "name": "Eye - Realistic",
+      "verts": 946,
+      "faces": 944,
+      "quads": 944,
+      "tris": 0,
+      "quad_ratio": 1.0,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "materials": [],
+      "modifiers": [],
+      "dimensions": [
+        0.034,
+        0.034,
+        0.034
+      ]
+    }
+  ]
+}

@@ -1,129 +1,108 @@
-# Photorealistic Character Production Workflow (Stage 2–9 Quality Gates)
+# Photorealistic Character Production Workflow (v3: Base-Mesh-First + Human Visual Gates)
 
-## Goal & hard rule
-Produce a reusable, editable, animation-ready **film-grade** character asset with stable identity and documented quality, targeting Blender 5.x on Windows 11 + RTX A4000 under WorkBuddy orchestration.
+## Goal & hard rules
+Produce a reusable, editable, animation-ready **film-grade** character asset with stable identity and documented quality, targeting Blender 5.0 on Windows 11 + RTX A4000 under WorkBuddy orchestration.
 
-> **MACHINE AUDIT PASS != FILM-GRADE PASS.** `validate_character_asset.py` and `validate_character_quality.py` only prove structural/technical integrity. A character may be marked **film-grade** ONLY after every visual gate in Stage 2–9 is explicitly approved by a human artist with renders as evidence. Procedural blockouts, primitives or mannequins MUST be reported as FAIL / BLOCKOUT, never as finished photorealistic heroes.
+> 1. **禁止程序化人体拼接**：不得用 loft/tube/sphere 生成人体或五官（CHR_001/CHR_002/CHR_003 已证实此路线只能得到 Blockout）。
+> 2. **基础人体优先**：从 MPFB2（CC0 核心资产）或 Blender Studio Human Base Meshes v1.4.1（CC0）等合规高质量基础网格起步；不得把 MPFB 默认模型直接认定为电影级成品。
+> 3. **机器审计通过 != 电影级通过**：顶点数/面数/材质数/脚本退出码只证明结构完整；电影级放行必须依赖 8 类人工视觉验收逐项 PASS 与证据图。
+> 4. **样板未过不扩大生产**：基础人体+面部样板未通过视觉验收前，禁止进入服装、头发、绑定、动作与批量生产。
 
-## Inputs
-- Character brief and intended camera distance / shot types.
-- Approved visual references and license/source records.
-- Target body proportions, identity anchors, wardrobe and expression requirements.
-- Animation requirements and target frame rate.
-- Output resolution, renderer and VRAM budget.
+## Inputs / Project layout
+- Inputs: character brief, approved references with license records, target proportions/identity anchors, shot distances, animation needs, VRAM budget.
+- Layout: `CHAR_<id>/{project,source/scripts,source/references,source/highpoly,textures/source,textures/baked,renders/{clay,lookdev,turntable,pose_tests},reports}`.
 
-## Project layout
-```
-CHAR_<id>/
-  project/  source/scripts/  source/references/  source/highpoly/
-  textures/source/  textures/baked/
-  renders/clay/  renders/lookdev/  renders/turntable/  renders/pose_tests/
-  reports/character_spec.md  reports/asset_manifest.json
-  reports/validation_report.json  reports/quality_validation_report.json
-  reports/known_issues.md  reports/acceptance_report.md
-```
-
-## Tooling baseline (verified in Blender 5.0.0, 2026-12-23)
-- Machine audit: `blender/scripts/validate_character_asset.py` (structure), `blender/scripts/validate_character_quality.py` (UV/weights/rig/8 extreme poses), `blender/scripts/pose_test_suite.py`.
-- Turntable & views: `blender/scripts/render_character_turntable.py` (default 120 frames, `--mode full|face|both`, `--views`, `--report`).
-- Verified native capabilities: Multires, Sculpt mode, Voxel/QuadriFlow remesh, Shape Keys + Drivers, Smart UV, Cycles AO bake, Principled Hair BSDF, Hair Curves, Cloth/Collision, Rigify (in-process), direct weight API. See `docs/toolchain/toolchain_compatibility.md`.
-- No paid assets/plugins assumed; all external references and base meshes require license records.
+## Verified tooling baseline (Blender 5.0.0, 2026-12-23)
+- Base human: MPFB2 v2.0.18 installed as isolated extension (`BLENDER_USER_EXTENSIONS=D:\AI_Studio\AI\third_party\mpfb_extensions`), 19,158 verts / 18,486 faces / 100% quads / 1,477 morph targets / 163-bone built-in rig.
+- Base mesh library: Blender Studio Human Base Meshes v1.4.1 CC0 (382 objects, `GEO-body_male_realistic` 99.8% quads, `GEO-head_sculpting_realistic`, eyes/eyelids/ears/jaw/hand).
+- CC0 skin: MakeHuman `skins02_cc0` (`toigo_light_skin_male_freckles.mhmat` + textures).
+- Native: Multires, Sculpt, Voxel/QuadriFlow, Smart UV, Cycles AO bake, Hair Curves, Cloth/Collision, Rigify, Shape Keys. See `docs/toolchain/toolchain_compatibility.md` and `docs/route/PHASE_2_TOOLCHAIN.md`.
+- Audit: `validate_character_asset.py`, `validate_character_quality.py`, `pose_test_suite.py`, `render_character_turntable.py`.
 
 ---
 
-## Stage 2 — Blockout and anatomy
-- **输入**：Stage 0 已批准 `character_spec.md`、身份锚点、比例表、服装轮廓、许可来源记录。
-- **制作任务**：按真实尺度搭建主要体块与服装体积，A-pose 中性站立，检查头身比、关节位置、手足比例、自然不对称。
-- **自动化检查**：`validate_character_asset.py`（对象存在、非流形/退化/散点、UV/材质槽）；`validate_character_quality.py`（权重/骨骼基础）。
-- **人工视觉检查**：正/侧/背/三分之四 Clay 视图审查轮廓、头身比、肩髋膝踝位置、姿态自然度。
-- **通过标准**：机器结构 0 BLOCKER/MAJOR；四视图轮廓与规格一致且经人工签字。
-- **失败标准**：比例偏差、关节错位、明显几何体拼凑、无材料/UV 或机器 MAJOR 失败。
-- **检查点**：`project/CHAR_<id>_blockout.blend`（保留未修改版本）。
-- **渲染证据**：`renders/clay/view_front|side|back|three_quarter.png`。
-- **验收报告**：`reports/stage_02.md`（机器结果 + 人工签字 + 未决项）。
+## Stage 2 — Base human selection & anatomy (基础人体选择与解剖)
+- **输入**：规格、许可来源表、目标比例。
+- **任务**：导入/生成 MPFB 或 Blender Studio CC0 基础人体，调整比例并记录来源、四边面比例、UV、真实尺度、landmark 测量。
+- **自动检查**：`validate_character_asset.py` 结构/UV/材质；许可与哈希记录。
+- **人工视觉检查**：正/侧/背 Clay 全身图，比例、骨骼标志、手足、自然不对称。
+- **通过 / 失败**：PASS = 无拼接感 + 比例解剖合格 + 许可清晰；FAIL = 比例/解剖错误、拓扑低质、来源不明。
+- **检查点/证据/报告**：`project/CHAR_<id>_base.blend`；`renders/clay/view_front|side|back.png`；`reports/stage_02.md`。
 
-## Stage 3 — Head, face and expression structure
-- **输入**：批准的中性头部轮廓、身份锚点（颅骨、额、眉弓、眼距、眼睑、鼻梁/鼻尖/鼻翼、颧骨、下颌、唇、耳、发际线）、表情清单。
-- **制作任务**：雕刻颅骨与下颌体块、眼窝与包裹眼球的眼睑（上/下睑、泪阜、内外眦）、鼻梁鼻翼鼻孔、上下唇与口裂、颊部与耳廓；制作牙齿/口腔；建立 neutral / blink / smile / frown / jaw open / speech Shape Keys 或骨控。
-- **自动化检查**：Shape Keys 与驱动存在性、眼部/口腔对象命名与分件、UV/权重基础检查。
-- **人工视觉检查**：灰模正面/侧面/三分之四近景、眼睑贴合、唇闭合、表情组合无穿插与体积塌陷、身份一致性。
-- **通过标准**：近景中五官结构和身份锚点稳定可信；表情组合无眼睑咬合、唇穿插或皱纹塌陷；人工签字。
-- **失败标准**：程序化点状鼻孔/无眼睑/无口腔、表情塌缩、身份漂移、仅靠贴图掩盖结构错误。
-- **检查点**：`project/CHAR_<id>_head_highpoly.blend` + `CHAR_<id>_face_rig.blend`。
-- **渲染证据**：`renders/clay/face_neutral|blink|smile|jaw_open.png`、`renders/lookdev/face_closeup.png`。
-- **验收报告**：`reports/stage_03.md`。
+## Stage 3 — Face & facial features (基础人体+面部样板门禁)
+- **输入**：通过 Stage 2 的基础人体、身份锚点、五官参考。
+- **任务**：在基础网格上人工雕刻颅骨/下颌/颧骨/眉弓；完成眼球与上下眼睑贴合、泪阜/内外眦、鼻梁鼻翼鼻孔、上下唇与口裂、牙弓与口腔、耳廓；眉毛睫毛与皮肤微细节。
+- **自动检查**：Shape Keys/分件命名、UV/材质槽、五官对象存在性。
+- **人工视觉检查**：正面/侧面/45° 面部近景 + 眼/鼻/嘴/耳局部特写；对照阶段 4 样板验收记录。
+- **通过 / 失败**：PASS = 五官结构完整、虹膜居中可见、眼睑贴合、无点状替代/空腔；FAIL = 眼窝空腔、虹膜不可见、无眉毛睫毛、点状鼻孔、塑料感。
+- **检查点/证据/报告**：`project/CHAR_<id>_face_sample.blend`；`renders/face/*`、`renders/details/*`；`reports/stage_03.md`。
+- **硬门**：本阶段 FAIL 则立即停止，不得进入 Stage 4–9。
 
-## Stage 4 — High-poly and production topology / UV
-- **输入**：已批准高模雕刻源；镜头距离与密度预算。
-- **制作任务**：保留高模源；另建变形用生产网格，眼周/口周同心环线，肩肘腕髋膝踝变形环线；极点避开高可见/高变形区；UV 接缝规划、texel 密度一致、法线/AO/位移烘焙并做 cage/ray-distance 校验。
-- **自动化检查**：`validate_character_quality.py` UV 检测（存在、0–1 范围、意外 UV 重叠 SAT 检测、区分有意镜像/堆叠并标 `MANUAL_REVIEW`）、非流形/退化/散点/线边、材质与贴图路径完整性。
-- **人工视觉检查**：线框/拓扑截图、UV 布局与接缝、烘焙法线掠射光检查、关节弯曲形变线框。
-- **通过标准**：机器 UV 与网格 0 MAJOR；人工确认变形环线与 UV 接缝合格。
-- **失败标准**：柱面自动投影造成意外重叠且未处理、眼口无同心环线、非流形/退化面、烘焙接缝明显。
-- **检查点**：`project/CHAR_<id>_retopo.blend`、`CHAR_<id>_uv_baked.blend`、`source/highpoly/` 保留源。
-- **渲染证据**：`renders/clay/topology_wireframe.png`、`renders/lookdev/uv_layout.png`、`renders/lookdev/bake_normal_grazing.png`。
-- **验收报告**：`reports/stage_04.md` + `quality_validation_report.json`。
+## Stage 4 — High-poly sculpt & production topology / UV
+- **输入**：通过 Stage 3 的面部+身体基础；高模源计划。
+- **任务**：Multires/Sculpt 高模细化；另存变形用生产网格（眼周/口周同心环线、关节支撑环线）；UV 接缝规划与法线/AO/位移烘焙。
+- **自动检查**：`validate_character_quality.py` UV 越界/意外重叠、非流形/退化/散点、外部贴图路径。
+- **人工视觉检查**：线框拓扑图、UV 布局、烘焙掠射光接缝。
+- **通过 / 失败**：PASS = 0 机器 MAJOR + 环线与接缝人工确认；FAIL = 意外 UV 重叠、极点位于高变形区、烘焙穿帮。
+- **检查点/证据/报告**：`project/CHAR_<id>_retopo.blend`、`_uv_baked.blend`；`renders/topology/*`、`renders/uv/*`；`reports/stage_04.md`。
 
-## Stage 5 — Wardrobe, hair and accessories
-- **输入**：服装层次、版型、材质说明、发际线与发型策略、配件清单、许可记录。
-- **制作任务**：分层服装（厚度/里衬/缝线/下摆/闭合件/符合重力与张力的褶皱）；头发分区发束、发际线、主发团/次发团/flyaway；配件真实尺度与挂点；中性及极端姿态碰撞检查。
-- **自动化检查**：分件命名与集合、碰撞修改器配置、`validate_character_quality.py` 身体-服装 BVH 穿插统计（输出计数，视觉判定标 `MANUAL_REVIEW`）。
-- **人工视觉检查**：正侧背及极端姿态下服装贴合、发际线、发丝轮廓、背光头发、配件穿模。
-- **通过标准**：要求镜头中无可见重大穿插；服装褶皱与头发轮廓经人工签字。
-- **失败标准**：刚性壳体冒充布料、头盔式单块头发、明显穿模或悬空、缺少厚度。
-- **检查点**：`project/CHAR_<id>_wardrobe.blend`。
-- **渲染证据**：`renders/lookdev/wardrobe_front|back|three_quarter.png`、`renders/pose_tests/cloth_collision_extreme.png`。
-- **验收报告**：`reports/stage_05.md`。
+## Stage 5 — Skin PBR & look development
+- **输入**：UV 与烘焙贴图、CC0 皮肤贴图或 MPFB 皮肤节点树、AgX 设置。
+- **任务**：皮肤受限 SSS、毛孔/皮纹法线与粗糙度变化、眼球分层、唇/甲/耳材质；低成本预览与最终预设。
+- **自动检查**：材质槽、贴图路径、渲染设备与显存记录。
+- **人工视觉检查**：中性/三分之四/轮廓光近景，不蜡不橙不塑料、高光不剪切。
+- **通过 / 失败**：PASS = 三类灯光下皮肤可信；FAIL = 塑料/蜡感、贴图尺度错误、纯色节点替代。
+- **检查点/证据/报告**：`project/CHAR_<id>_lookdev.blend`；`renders/skin_test/*`；`reports/stage_05.md`。
 
-## Stage 6 — Materials and look development
-- **输入**：已批准 UV 与烘焙贴图、中性棚拍照明、目标镜头色温。
-- **制作任务**：皮肤受限 SSS + 粗糙度/色泽变化；眼球巩膜/虹膜/瞳孔/角膜分层；头发 Principled Hair BSDF；织物/皮革/金属按物理尺度区分 weave/粗糙度/金属度/磨损；低成本预览与最终材质预设分离。
-- **自动化检查**：材质槽完整、贴图路径存在或打包、色彩管理（AgX）、渲染设备与显存记录、低采样预览成功。
-- **人工视觉检查**：中性正面/三分之四/轮廓光下皮肤不过蜡不偏橙、高光不剪切、暗部不死黑、各材质可区分。
-- **通过标准**：三类灯光下材质可信且经人工签字。
-- **失败标准**：纯色块、皮肤过散射/塑料感、贴图缺失、高光剪切或阴影崩坏。
-- **检查点**：`project/CHAR_<id>_lookdev.blend` + 材质预设。
-- **渲染证据**：`renders/lookdev/material_swatches.png`、`renders/lookdev/beauty_front|three_quarter|rim.png`。
-- **验收报告**：`reports/stage_06.md`。
+## Stage 6 — Wardrobe, cloth & hair grooming（仅在样板 PASS 后启用）
+- **输入**：通过 Stage 3–5 的样板工程；服装/发型设计与许可。
+- **任务**：分层服装（厚度/缝线/布料解算/碰撞）；头发发际线、主发团、次发束与 flyaway。
+- **自动检查**：命名/集合、Cloth/Collision 配置、BVH 穿插统计（视觉判定标 `MANUAL_REVIEW`）。
+- **人工视觉检查**：中性及 8 姿态服装贴合、发际线、背光轮廓、穿插。
+- **通过 / 失败**：PASS = 无可见重大穿插，褶皱/发丝可信；FAIL = 刚性壳体、头盔式头发、明显穿模。
+- **检查点/证据/报告**：`project/CHAR_<id>_wardrobe.blend`；`renders/lookdev/wardrobe_*`；`reports/stage_06.md`。
 
-## Stage 7 — Rigging and deformation
-- **输入**：已批准生产拓扑与关节位置、未绑定网格检查点、动画需求。
-- **制作任务**：separate deform bones / control rig（推荐 Rigify 或记录等价方案）、命名与左右一致、蒙皮权重初始解 + 人工修正肩腋/肘/腕/髋/膝/腰部、面部控制、约束与文档。
-- **自动化检查**：`validate_character_quality.py` 骨骼命名/层级无环、未绑定顶点、权重归一化、异常权重、空变形组、Armature 修改器关联；8 姿态测试集（T-Pose / A-Pose / Arms_Up / Arms_Forward / Elbow_Bend / Deep_Squat / Single_Leg_Lift / Torso_Twist）执行并输出关节坐标与 BVH 穿插计数。
-- **人工视觉检查**：8 姿态渲染审查肩腋塌陷、肘膝体积、糖果包装扭转、服装穿插、脚底接触。
-- **通过标准**：机器权重 0 MAJOR；8 姿态无严重塌陷/撕裂，人工签字。
-- **失败标准**：未绑定顶点、权重和偏离、肩腋塌陷、衣袖穿模；**仅有 Armature 修改器不构成通过**。
-- **检查点**：`project/CHAR_<id>_rigged.blend`（保留未绑定检查点）。
-- **渲染证据**：`renders/pose_tests/pose_<8_names>.png` + 标准化姿态对照图。
-- **验收报告**：`reports/stage_07.md` + `quality_validation_report.json`。
+## Stage 7 — Rigging, facial expressions & extreme poses
+- **输入**：生产网格、未绑定检查点、动画与表情需求。
+- **任务**：MPFB 内置 rig 或 Rigify + 控制层；人工修正肩腋/肘/腕/髋/膝权重；面部 Shape Keys/骨控与表情组合测试；8 姿态测试集。
+- **自动检查**：`validate_character_quality.py` 骨骼命名/层级、未绑定顶点、权重归一化、异常权重、8 姿态关节与 BVH 统计。
+- **人工视觉检查**：8 姿态与表情近景，无肩腋塌陷、扭转、穿插、眼睑咬合。
+- **通过 / 失败**：PASS = 机器权重 0 MAJOR + 姿态/表情人工签字；FAIL = 仅存在 Armature 修改器或任一极值姿态崩坏。
+- **检查点/证据/报告**：`project/CHAR_<id>_rigged.blend`；`renders/pose_tests/*`、`renders/expressions/*`；`reports/stage_07.md`。
 
-## Stage 8 — Turntable and pose tests
-- **输入**：已绑定与 Lookdev 完整角色。
-- **制作任务**：`render_character_turntable.py --frames 120 --mode both --views --report --render` 生成 120 帧全身转台、120 帧面部近景转台、标准化正/侧/背/三分之四/面部特写视图及统一姿态对照图；统一灯光、相机、分辨率（480×720 全身 / 540×540 近景）、16 samples、OIDN、AgX。
-- **自动化检查**：全部帧与视图 PNG 非零字节、MD/HTML 报告生成；关键帧抽检无黑帧。
-- **人工视觉检查**：360° 轮廓连续、身份无漂移、接缝/闪烁、服装与头发穿插、近景材质表现。
-- **通过标准**：120 帧完整输出；人工确认转台与姿态对照无可见缺陷。
-- **失败标准**：帧缺失/黑帧、身份漂移、明显穿插或光照不一致。
-- **检查点**：`project/CHAR_<id>_turntable.blend`。
-- **渲染证据**：`renders/turntable/full/`、`renders/turntable/face/`、`renders/turntable/views/`、`turntable_acceptance_report.md/.html`。
-- **验收报告**：`reports/stage_08.md`。
+## Stage 8 — Turntable & final render evidence
+- **输入**：完整角色工程。
+- **任务**：`render_character_turntable.py --frames 120 --mode both --views --report --render`，统一灯光/相机/分辨率（480×720 全身 / 540×540 近景）/16 samples/OIDN/AgX。
+- **自动检查**：120 帧与 5 视图 PNG 非零字节、MD/HTML 报告；关键帧抽检无黑帧。
+- **人工视觉检查**：360° 轮廓连续、身份无漂移、接缝/闪烁、穿插、近景材质。
+- **通过 / 失败**：PASS = 全部输出 + 人工确认；FAIL = 缺帧/黑帧/身份漂移/明显穿插。
+- **检查点/证据/报告**：`project/CHAR_<id>_turntable.blend`；`renders/turntable/*`；`reports/stage_08.md`。
 
-## Stage 9 — Save, reopen and final delivery
-- **输入**：Stage 2–8 全部签字与报告。
-- **制作任务**：保存 master `.blend`，关闭进程后用**全新后台进程**重新打开；运行 `validate_character_asset.py` 与 `validate_character_quality.py`；重新渲染验证外部资源与贴图路径；整理源脚本、贴图、许可清单、资产清单、验收报告与问题清单。
-- **自动化检查**：重开成功、0 BLOCKER/MAJOR（两个验证器）、0 缺失外部图像、贴图打包或相对路径确定、渲染产物可复现。
-- **人工视觉检查**：最终交付渲染与 Stage 2–8 全部门禁签字汇总。
-- **通过标准**：全部 Stage 2–9 人工签字 + 机器检查通过 + 无未关闭 BLOCKER/MAJOR。
-- **失败标准**：任一阶段人工未签字、重开失败、机器 BLOCKER/MAJOR、缺失外部资源；**此时必须如实标记 FAIL / BLOCKOUT，不得降低电影级标准**。
-- **检查点**：`project/CHAR_<id>_master.blend`（最终版）。
-- **渲染证据**：最终 beauty + 转台 + 姿态对照 + 近景渲染。
-- **验收报告**：`reports/acceptance_report.md`、`reports/known_issues.md`、`reports/asset_manifest.json`。
+## Stage 9 — Reopen, deliver & final sign-off
+- **输入**：Stage 2–8 全部人工签字与报告。
+- **任务**：保存 master `.blend`；**全新后台进程重开**并运行两个验证器；重新渲染验证外部资源；整理源脚本、贴图、许可与问题清单。
+- **自动检查**：重开成功、0 BLOCKER/MAJOR、0 缺失外部图像、渲染可复现。
+- **人工视觉检查**：8 类门禁汇总签字。
+- **通过 / 失败**：PASS = 8 类全 PASS + 机器通过 + 0 未关闭问题；FAIL = 任一项未通过，**如实标记 FAIL / 基础样板，不得降低标准**。
+
+---
+
+## 8 类人工视觉质量门禁（每项必须有证据图 + 自动结果 + 人工结论 + PASS/FAIL）
+
+| # | 检查项 | 必需证据图 | 自动检查 | 人工验收结论 | PASS / FAIL |
+|---|---|---|---|---|---|
+| 1 | 人体比例与解剖 | 全身正/侧/背 Clay | landmark 测量、机器结构 | 比例/骨骼标志/手足/自然不对称 | 逐项填写 |
+| 2 | 面部雕刻与五官结构 | 面部正/侧/45° + 眼/鼻/嘴/耳局部 | 分件与 Shape Keys 检查 | 虹膜可见、眼睑贴合、鼻孔开口、唇闭合、牙弓、耳廓、眉睫 | 逐项填写 |
+| 3 | 拓扑与 UV | 线框拓扑图 + UV 布局/接缝图 | UV 越界/重叠、非流形/退化 | 眼口关节环线流向、极点与接缝位置 | 逐项填写 |
+| 4 | 皮肤材质与细节 | 中性/3/4/轮廓光近景 + Clay 对照 | 贴图路径/材质槽/色彩管理 | 无塑料蜡感、微表面尺度、高光暗部 | 逐项填写 |
+| 5 | 服装与头发 | 服装贴合图 + 背光发型图 + 碰撞图 | BVH 穿插计数（MANUAL_REVIEW） | 褶皱、发际线、发丝轮廓、穿插 | 逐项填写 |
+| 6 | 绑定与表情 | 控制器图 + 表情对照图 | 权重归一化/未绑定/异常权重 | 控制可用性、表情组合无咬合塌陷 | 逐项填写 |
+| 7 | 动作与极端姿态 | 8 姿态对照图 | 姿态关节坐标/BVH | 肩腋/肘/髋/膝体积、脚底接触、碰撞 | 逐项填写 |
+| 8 | 最终渲染 | 120 帧转台抽检 + 5 视图 + 近景 beauty | 输出完整性/黑帧抽检 | 身份一致、光照一致、无闪烁与穿帮 | 逐项填写 |
+
+**放行规则**：8 项全部人工 PASS 且机器 0 BLOCKER/MAJOR，才可在验收报告签署「电影级成品」；否则如实标注当前实际等级（基础样板 / Blockout / 未完成）与 `known_issues.md`。
 
 ## WorkBuddy orchestration rules
-1. 用一份 `character_spec.md` 作为唯一事实源；每个 Stage 作为一个有界任务并保存检查点。
-2. 仅在定义的 Gate 处向用户请求批准，不因微小操作反复打断。
-3. 遇到需要人工雕刻/重拓扑/梳理/权重修正的阶段：准备好场景与操作说明，明确标出人工步骤，**不得伪造自动化完成**。
-4. 每轮迭代保留前一版本与失败证据；`known_issues.md` 记录所有未关闭问题与严重度。
-
-## Deliverables
-Editable master .blend, high-poly/source mesh where available, production mesh, UVs, materials, rig, action tests, 120-frame turntable, texture files, character spec, license manifest, validation/quality reports and known-issues list.
+1. 单一 `character_spec.md` 作为事实源；每阶段保存检查点与版本化目录，不覆盖历史工程。
+2. 仅在阶段 Gate 处请求批准；需要人工雕刻/重拓扑/Grooming/权重时，准备场景与说明并明确标出人工步骤，**不得伪造自动化完成**。
+3. 脚本只做自动化操作、数据检查、批渲染与证据归档；所有渲染证据保留路径与时间戳。

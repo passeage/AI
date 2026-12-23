@@ -1,33 +1,28 @@
 ---
 name: topology-retopology
-description: Plan clean, deformation-aware topology, UVs and multiresolution workflows for photorealistic Blender characters.
+description: 面部与身体重拓扑：保留高模源，构建变形友好的四边面生产网格。
 ---
-# Topology, Retopology and UV
+# topology-retopology
 
-## Topology strategy
-- Decide whether the asset is a hero close-up, mid-shot or background character before choosing density.
-- Preserve a high-poly sculpt. Retopologize a separate production mesh; do not destroy the source.
-- Use quad-dominant edge flow around eyes, mouth, nostrils, shoulders, elbows, wrists, hips, knees and ankles.
-- Place poles away from high-deformation and high-visibility areas where possible.
-- Avoid long thin triangles, accidental non-manifold edges, internal faces, duplicate vertices and unstable shading.
-- Use support loops or subdivision creases intentionally; test silhouette after subdivision.
+## 定位与硬约束
+为绑定与表情提供可控变形环线，不以 QuadriFlow 自动结果直接替代人工环线审校。
 
-## Deformation loops
-- Eyes: concentric loops following eyelid opening.
-- Mouth: concentric loops around lips and mouth corners, supporting speech and expression.
-- Shoulders and hips: loops that preserve volume through rotation.
-- Elbows and knees: sufficient loops across the bend, with topology aligned to deformation.
-- Hands: maintain readable knuckles and webbing; avoid collapsed finger bases.
+> **禁止**：不得用 loft/tube/sphere 等程序化几何拼接冒充专业人体建模；不得把 MPFB 默认生成模型或任何未雕刻基础网格标记为电影级成品。程序脚本只负责自动化操作、数据检查、批处理和证据归档。
 
-## UV and maps
-- Plan seams in low-visibility or natural garment/body boundaries.
-- Check texel density consistency for the intended camera distance.
-- Prevent UV overlaps unless intentionally mirrored/stacked and compatible with the texture workflow.
-- Bake normals, AO and displacement from high to low poly using explicit cage and ray-distance checks.
-- Validate tangent-space normal orientation and seams under grazing light.
+## 输入
+已通过视觉验收的高模源、动画/表情需求、镜头密度预算。
 
-## Automated checks
-Run Blender mesh checks for non-manifold edges, loose geometry, degenerate faces, zero-area faces, unapplied transforms where relevant, missing UV maps and missing materials. Automated checks do not replace visual review of edge flow or deformation.
+## 输出
+生产网格 .blend、线框拓扑检查图（眼周/口周/肩/肘/髋/膝）、非流形/退化机器报告、人工拓扑签字。
 
-## Deliverables
-Keep high-poly, retopo, UV and final deformation mesh identifiable. Include topology screenshots and a deformation test report.
+## 使用工具（已在本机 Blender 5.0 实测）
+Blender 5.0 QuadriFlow Remesh、Voxel Remesh、Decimate、Shrinkwrap、手工环线编辑；`validate_character_asset.py` / `validate_character_quality.py`。
+
+## 执行步骤
+1. 保留高模源 → 2. 生成四边面生产网格 → 3. 人工布置眼周/口周同心环线与关节支撑环线 → 4. Shrinkwrap 贴合高模 → 5. 机器检查非流形/退化/散点 → 6. 弯曲测试与线框截图。
+
+## 验收标准
+0 非流形/退化/散点；眼口关节环线经人工确认；细分后轮廓与高模一致；人工 PASS。
+
+## 失败处理
+拓扑流向混乱、极点位于高可见/高变形区或机器检查 MAJOR → 重做局部环线。

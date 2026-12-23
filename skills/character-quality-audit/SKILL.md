@@ -1,41 +1,28 @@
 ---
 name: character-quality-audit
-description: Audit Blender character projects for structure, geometry, materials, UVs, rig readiness, missing assets and delivery completeness.
+description: 人物质量审计：机器结构检查 + 8 类人工视觉门禁，拒绝虚报 PASS。
 ---
-# Character Quality Audit
+# character-quality-audit
 
-## Audit principles
-- Inspect the actual saved .blend, not only the build script or a screenshot.
-- Separate machine-checkable results from visual/artistic review.
-- Never report a criterion as passed if it was not tested.
-- Report warnings and skipped checks; do not silently downgrade requirements.
+## 定位与硬约束
+最终放行门禁。机器审计通过不等于电影级通过；每项必须附证据图、自动结果、人工结论与明确 PASS/FAIL。
 
-## Machine checks
-1. File opens in a fresh Blender background process.
-2. Required character collections and expected objects exist.
-3. Meshes have geometry, no loose vertices, no degenerate faces and no unexpected non-manifold edges.
-4. Meshes have UV layers and material slots where required.
-5. Textures referenced by image nodes exist or are packed; flag missing paths.
-6. Armatures and vertex groups exist when rigging is required.
-7. Meshes intended for deformation have an armature modifier and matching vertex groups.
-8. Scene has a camera, render engine, resolution, frame rate and output settings.
-9. No obvious placeholder object names remain in deliverable collections.
-10. Project report and asset/license manifest exist.
+> **禁止**：不得用 loft/tube/sphere 等程序化几何拼接冒充专业人体建模；不得把 MPFB 默认生成模型或任何未雕刻基础网格标记为电影级成品。程序脚本只负责自动化操作、数据检查、批处理和证据归档。
 
-## Visual checks requiring human review
-- Anatomy and silhouette from front/side/back/three-quarter.
-- Face identity and expression deformation.
-- Topology flow around joints and face.
-- Skin/eye/hair/fabric material plausibility.
-- Clothing fit, hair intersections and accessory attachment.
-- Rig deformation at extreme poses and foot contact.
-- Turntable continuity, flicker and shading artifacts.
+## 输入
+已保存 .blend、全部渲染证据、脚本机器审计报告、character_spec.md。
 
-## Severity
-- BLOCKER: file fails to open, required geometry missing, broken links, unusable rig.
-- MAJOR: severe anatomy/topology/deformation defects or identity drift.
-- MINOR: localized shading, texture, naming or detail issues.
-- NOTE: optimization or polish suggestions.
+## 输出
+quality_validation_report.json/.md、8 类视觉验收表、acceptance_report.md、known_issues.md、PASS/FAIL 结论。
 
-## Report format
-Return timestamp, Blender version, project path, tested checks, passed/failed/skipped counts, severity-grouped findings, evidence paths and next corrective action. Machine validation is not a substitute for artistic approval.
+## 使用工具（已在本机 Blender 5.0 实测）
+`validate_character_asset.py`、`validate_character_quality.py`、`render_character_turntable.py`（120 帧 + 5 视图 + 报告）、独立后台进程重开验证。
+
+## 执行步骤
+1. 新进程重开 .blend 并验证外部资源 → 2. 运行两个验证器 → 3. 逐项检查 8 类视觉证据（比例解剖/面部五官/拓扑 UV/皮肤材质/服装头发/绑定表情/动作极端姿态/最终渲染）→ 4. 人工逐项填 PASS/FAIL 与证据路径 → 5. 任一 FAIL 则总体 FAIL。
+
+## 验收标准
+8 类视觉检查全部人工 PASS + 机器 0 BLOCKER/MAJOR + 0 缺失外部资源 + 无未关闭问题。
+
+## 失败处理
+任一视觉项 FAIL 或机器 BLOCKER/MAJOR → 总体 FAIL，如实标记为 Blockout/未完成，禁止降低电影级标准。

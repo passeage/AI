@@ -23,3 +23,7 @@ tmp/
 Thumbs.db
 .vscode/
 .idea/
+# Third-party downloaded binary assets (reproducible URLs + SHA256 documented in third_party/README.md)
+third_party/*
+!third_party/README.md
+*.zip

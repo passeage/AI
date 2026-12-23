@@ -1,0 +1,40 @@
+{
+  "blender": "5.0.0",
+  "steps": [
+    {
+      "name": "extension_loaded",
+      "ok": true,
+      "detail": "enabled modules=547"
+    },
+    {
+      "name": "import_python_api",
+      "ok": true,
+      "detail": "HumanService/TargetService/LocationService"
+    },
+    {
+      "name": "create_human",
+      "ok": true,
+      "detail": "{'object': 'Human', 'verts': 19158, 'faces': 18486, 'quad_ratio': 1.0, 'uv_layers': ['UVMap'], 'dimensions': [1.051, 0.43, 1.659], 'shape_keys': 9}"
+    },
+    {
+      "name": "load_morph_target",
+      "ok": true,
+      "detail": "loaded nose-volume-incr.target.gz weight=0.5"
+    },
+    {
+      "name": "add_builtin_rig",
+      "ok": true,
+      "detail": "rig=Human.rig bones=163"
+    },
+    {
+      "name": "mpfb_asset_data",
+      "ok": true,
+      "detail": "data_root=D:\\AI_Studio\\AI\\third_party\\mpfb_extensions\\user_default\\mpfb\\data\\"
+    },
+    {
+      "name": "skin_material_service",
+      "ok": true,
+      "detail": "materials service lookup: No loadable module for mpfb.services.materialsservice"
+    }
+  ]
+}
