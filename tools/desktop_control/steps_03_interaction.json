@@ -1,0 +1,8 @@
+[
+  {"name": "02_shot_before", "code": "await cua.desktop.getScreenshot();"},
+  {"name": "03_click_file_menu", "code": "await cua.desktop.click([80, 92]); await new Promise(r => setTimeout(r, 600)); await cua.desktop.getScreenshot();"},
+  {"name": "04_escape_menu", "code": "await cua.desktop.pressKey(\"Escape\");"},
+  {"name": "05_f3_paste", "code": "await cua.desktop.pressKey(\"F3\"); await new Promise(r => setTimeout(r, 700)); await cua.desktop.paste(\"CUA_TEST\"); await new Promise(r => setTimeout(r, 700)); await cua.desktop.getScreenshot();"},
+  {"name": "06_escape_cleanup", "code": "await cua.desktop.pressKey(\"Escape\"); await cua.desktop.pressKey(\"Escape\");"},
+  {"name": "07_shot_final", "code": "await cua.desktop.getScreenshot();"}
+]

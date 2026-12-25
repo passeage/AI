@@ -1,5 +1,11 @@
 # 更新日志
 
+## 0.6.0 - 2026-12-25（WorkBuddy Windows 桌面控制能力建设）
+- 核实并启用官方 `@oai/cua-repl`（Codex 26.1218.6710.0 内置 `cua_node`），修复旧版禁用 `cua_repl` 的失效路径；备份 `~/.workbuddy/mcp.json` 后更新启用配置（需重启 WorkBuddy 生效）。
+- 新增后台驱动 `tools/desktop_control/cua_driver.py`（当前会话无需重启即可调用真实桌面 CUA）、统一 Skill `skills/desktop-control/SKILL.md`（已安装）。
+- 实测 7 项：3840×2160 桌面截图、Blender 窗口识别、激活、安全点击「文件」菜单、F3+`paste("CUA_TEST")` 键盘输入、界面变化识别、二次截图；`CHR_FACE_GUI_TASK.blend` SHA256 前后一致，未修改模型。
+- 记录可信模块目录、同会话截图基准、Blender 用 `paste` 等关键配置；归档安全证据与日志，排除含其他窗口的桌面原始截图。
+
 ## 0.5.0 - 2026-12-25（面部精修与眼部重建阶段）
 - 版本保护：v4 基线 SHA256 `75e19735…` 只读记录于 `face_refinement/VERSION_RECORD.md`，新建独立 `face_refinement/` 目录，v1–v3 实验版本保留可回退。
 - 官方 MakeHuman CC0 眼部资产核实与精确提取：通过 HTTP Range 从 `makehuman_system_assets_cc0.zip`（280,737,770 B，CC0）提取 eyes high/low-poly、brown 虹膜贴图、眉毛与睫毛共 14 个文件并 CRC32 校验；定位 mhclo（参考 hm08 眼眶顶点）、OBJ Y-up/10x 单位、中文 locale 材质节点名等 Blender 5.0 集成陷阱，详见 `OFFICIAL_EYE_ASSET_VERIFICATION.md`。

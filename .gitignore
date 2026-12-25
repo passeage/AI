@@ -54,3 +54,8 @@ characters/CHR_SAMPLE_BASE/face_refinement/evidence/v1_mhclo/
 characters/CHR_SAMPLE_BASE/face_refinement/evidence/v2_mhclo/
 characters/CHR_SAMPLE_BASE/face_refinement/evidence/v3_mhclo/
 characters/CHR_SAMPLE_BASE/face_refinement/*.log
+# Desktop control: exclude full-desktop pre-activation capture (privacy) and local MCP backup
+tools/desktop_control/evidence/01_desktop_before.png
+tools/desktop_control/evidence/04_f3_search_type.png
+tools/desktop_control/evidence/06_final_screenshot.png
+tools/desktop_control/backup/

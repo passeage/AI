@@ -1,0 +1,7 @@
+[
+  {"name": "02_click_file_menu", "code": "await cua.desktop.click([80, 92]); await cua.desktop.getScreenshot();"},
+  {"name": "03_escape_menu", "code": "await cua.desktop.pressKey(\"Escape\");"},
+  {"name": "04_f3_search_type", "code": "await cua.desktop.pressKey(\"F3\"); await cua.desktop.typeText(\"CUA_TEST\"); await cua.desktop.getScreenshot();"},
+  {"name": "05_escape_cleanup", "code": "await cua.desktop.pressKey(\"Escape\"); await cua.desktop.pressKey(\"Escape\");"},
+  {"name": "06_final_screenshot", "code": "await cua.desktop.getScreenshot();"}
+]
