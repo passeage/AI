@@ -1,0 +1,183 @@
+{
+  "blend": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\CHR_FACE_SKIN_TEST.blend",
+  "blender": "5.0.0",
+  "samples": 24,
+  "lighting_modes": [
+    "neutral",
+    "raking",
+    "cinematic"
+  ],
+  "evidence": {
+    "face_front": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\face\\face_front.png",
+      "bytes": 239078,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_face_front"
+    },
+    "face_45_L": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\face\\face_45_L.png",
+      "bytes": 240600,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_face_45_L"
+    },
+    "face_45_R": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\face\\face_45_R.png",
+      "bytes": 241199,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_face_45_R"
+    },
+    "face_side_L": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\face\\face_side_L.png",
+      "bytes": 238677,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_face_side_L"
+    },
+    "face_side_R": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\face\\face_side_R.png",
+      "bytes": 241218,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_face_side_R"
+    },
+    "eyes_both": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\eyes\\eyes_both.png",
+      "bytes": 274708,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_eyes_both"
+    },
+    "eye_L": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\eyes\\eye_L.png",
+      "bytes": 280940,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_eye_L"
+    },
+    "eye_R": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\eyes\\eye_R.png",
+      "bytes": 279781,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_eye_R"
+    },
+    "detail_nose": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\details\\detail_nose.png",
+      "bytes": 226749,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "EVID_CAM_detail_nose"
+    },
+    "detail_mouth": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\details\\detail_mouth.png",
+      "bytes": 225265,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "EVID_CAM_detail_mouth"
+    },
+    "detail_ear_L": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\details\\detail_ear_L.png",
+      "bytes": 229503,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "EVID_CAM_detail_ear_L"
+    },
+    "detail_ear_R": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\details\\detail_ear_R.png",
+      "bytes": 226310,
+      "resolution": [
+        480,
+        480
+      ],
+      "camera": "EVID_CAM_detail_ear_R"
+    },
+    "skin_neutral_face45": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\skin_lighting\\skin_neutral_face45.png",
+      "bytes": 240629,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_face_45_L"
+    },
+    "skin_neutral_eyes": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\skin_lighting\\skin_neutral_eyes.png",
+      "bytes": 274674,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_eyes_both"
+    },
+    "skin_raking_face45": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\skin_lighting\\skin_raking_face45.png",
+      "bytes": 237669,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_face_45_L"
+    },
+    "skin_raking_eyes": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\skin_lighting\\skin_raking_eyes.png",
+      "bytes": 289419,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_eyes_both"
+    },
+    "skin_cinematic_face45": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\skin_lighting\\skin_cinematic_face45.png",
+      "bytes": 241605,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_face_45_L"
+    },
+    "skin_cinematic_eyes": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\skin_lighting\\skin_cinematic_eyes.png",
+      "bytes": 275944,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_eyes_both"
+    },
+    "eyelid_structure_wire": {
+      "path": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\evidence\\final\\structure\\eyelid_structure_wire.png",
+      "bytes": 552976,
+      "resolution": [
+        540,
+        540
+      ],
+      "camera": "EVID_CAM_eyes_both"
+    }
+  }
+}

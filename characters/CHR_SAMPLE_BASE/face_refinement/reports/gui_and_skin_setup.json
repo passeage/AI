@@ -1,0 +1,15 @@
+{
+  "gui_blend": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\CHR_FACE_GUI_TASK.blend",
+  "skin_test_blend": "D:\\AI_Studio\\AI\\characters\\CHR_SAMPLE_BASE\\face_refinement\\CHR_FACE_SKIN_TEST.blend",
+  "reference_assets": [
+    "REF_CC0_OfficialHighPolyEyes",
+    "REF_CC0_OfficialEyebrows",
+    "REF_CC0_OfficialEyelashes"
+  ],
+  "official_source": "D:\\AI_Studio\\AI\\third_party\\asset_packs\\mh_system_extract",
+  "skin_test": {
+    "applied": false,
+    "reason": "Principled BSDF not found"
+  },
+  "manual_gui_required": true
+}

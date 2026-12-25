@@ -45,3 +45,12 @@ characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/*
 !characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/comparison/
 !characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/sculpt_changelog.json
 !characters/CHR_SAMPLE_BASE/v2_sculpt/evidence_v4/mesh_structure_report.json
+# Face refinement: keep GUI task + skin test blends, final evidence & reports; exclude intermediate diagnostics
+*.miora
+characters/CHR_SAMPLE_BASE/face_refinement/CHR_FACE_v1.blend
+characters/CHR_SAMPLE_BASE/face_refinement/CHR_FACE_v2.blend
+characters/CHR_SAMPLE_BASE/face_refinement/CHR_FACE_v3.blend
+characters/CHR_SAMPLE_BASE/face_refinement/evidence/v1_mhclo/
+characters/CHR_SAMPLE_BASE/face_refinement/evidence/v2_mhclo/
+characters/CHR_SAMPLE_BASE/face_refinement/evidence/v3_mhclo/
+characters/CHR_SAMPLE_BASE/face_refinement/*.log

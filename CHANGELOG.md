@@ -1,5 +1,12 @@
 # 更新日志
 
+## 0.5.0 - 2026-12-25（面部精修与眼部重建阶段）
+- 版本保护：v4 基线 SHA256 `75e19735…` 只读记录于 `face_refinement/VERSION_RECORD.md`，新建独立 `face_refinement/` 目录，v1–v3 实验版本保留可回退。
+- 官方 MakeHuman CC0 眼部资产核实与精确提取：通过 HTTP Range 从 `makehuman_system_assets_cc0.zip`（280,737,770 B，CC0）提取 eyes high/low-poly、brown 虹膜贴图、眉毛与睫毛共 14 个文件并 CRC32 校验；定位 mhclo（参考 hm08 眼眶顶点）、OBJ Y-up/10x 单位、中文 locale 材质节点名等 Blender 5.0 集成陷阱，详见 `OFFICIAL_EYE_ASSET_VERIFICATION.md`。
+- 新增 `attach_mhclo_assets.py`、`prepare_face_gui_task.py`、`render_face_evidence.py`。
+- 输出 `CHR_FACE_GUI_TASK.blend`（可直接打开的人工雕刻任务工程，含官方参考资产与任务提示）、`CHR_FACE_SKIN_TEST.blend`（SSS 0.14 / Roughness 0.38–0.54 / 微毛孔 Bump 0.025）、19 项三光照证据与 3 张 v4 对比图。
+- 分项门禁：眼部结构 **FAIL**（闭合眼窝壳未包裹眼球、虹膜不可见）、面部形体 **FAIL**（需 GUI 人工雕刻）、皮肤基础材质测试 **PASS(待人工终审)**；提供 `GUI_SCULPT_TASKS.md` 明确 GUI 人工步骤，不伪称完成。
+
 ## 0.4.0 - 2026-12-23（人体精细雕刻与面部精修）
 - 建立版本保护：`characters/CHR_SAMPLE_BASE/v1_initial/`（只读初版，SHA256 记录于 `VERSIONS.md`）与 `v2_sculpt/`（独立精修目录，未覆盖初版）。
 - 新增 `blender/scripts/sculpt_refine.py`：在现有 19,158 顶点 / 100% 四边面连续网格上以 60+ 解剖连续影响场沿法线雕刻（肩颈锁骨、胸背、腰腹骨盆、四肢、手足、眉弓/眶缘/鼻/唇/下颌/耳廓），加 Multires Level 1；禁止球体堆叠与几何拼接。
